@@ -84,7 +84,7 @@ Current State of the Portal as of Oct 1st 2026
 **Protocols**: 57 \
 **Auditors**: 15
 
-## Most notable changes since our last application
+### Most notable changes since our last application
 
 Note: this section as initially AI generated but includes manual edits and descriptions.
 
@@ -142,7 +142,7 @@ Note: this section as initially AI generated but includes manual edits and descr
    read more about the changes on Medium:
    <https://medium.com/@inferara/how-the-soroban-security-portal-is-evolving-5a37cb674217>
 
-## Previous Deliverables
+## Past Deliverables
 
 ### 2026 Q2
 
