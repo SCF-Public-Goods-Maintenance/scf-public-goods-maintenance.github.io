@@ -1063,7 +1063,7 @@ Description:
 **⚠️ Pending:**
 
 - https://github.com/stellar-registry/ui/issues/105, display account names wherever accounts appear
-  - https://github.com/stellar-registry/ui/pull/120 (ready for review), names for Wasm authors and
+  - https://github.com/stellar-registry/ui/pull/120 (merged December 14), names for Wasm authors and
     contract deployers
 - https://github.com/stellar-registry/ui/issues/107, partner teams register names for their
   accounts: not started; no account names registered on mainnet yet
