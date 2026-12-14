@@ -21,7 +21,7 @@ events, media, jobs and governance, published free and machine-readable._
 | ----------------------- | --------------------------------------------------------------------------------------------------- |
 | **Category**            | Ecosystem Visibility                                                                                |
 | **Website**             | <https://lumenloop.com>                                                                             |
-| **Backend (private)**   | <https://github.com/lumenloop/lumenloop-backend>                                                    |
+| **Backend (private)**   | <https://github.com/lumenloop/lumenloop-ng>                                                         |
 | **Ecosystem DB**        | <https://github.com/lumenloop/stellar-ecosystem-db>                                                 |
 | **Agent Skills**        | <https://github.com/lumenloop/lumenloop-skills>                                                     |
 | **First Released**      | March 2024                                                                                          |
