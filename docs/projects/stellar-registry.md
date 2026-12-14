@@ -1204,9 +1204,10 @@ Description:
   https://github.com/stellar-registry/actions/pull/29: reusable `registry-upgrade` workflow upgrades
   a named contract to a Wasm version already published in the same registry
 - Adopted in Registry's own contracts: https://github.com/stellar-registry/contracts/pull/72
-- Partially adopted in Perch: https://github.com/stellar-registry/perch/pull/128 uses the release and
-  publish workflows, repinned to actions v2.3.0 by https://github.com/stellar-registry/perch/pull/221;
-  contract upgrade still pending (https://github.com/stellar-registry/perch/issues/113)
+- Adopted in Perch: https://github.com/stellar-registry/perch/pull/128 uses the release and
+  publish workflows, repinned to actions v2.3.0 by https://github.com/stellar-registry/perch/pull/221
+  (https://github.com/stellar-registry/perch/issues/113). Contract upgrade doesn't apply: Perch's
+  contracts are immutable, and it moves registries by migration
 - Tansu: https://github.com/Consulting-Manao/tansu/issues/255 closed by
   https://github.com/Consulting-Manao/tansu/pull/269, which registers release Wasms on Registry as a
   Radicle job (Tansu is moving off GitHub Actions, so it ports the `registry-publish` steps rather
