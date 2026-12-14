@@ -1056,15 +1056,15 @@ Description:
 - https://github.com/stellar-registry/ui/issues/106, closed by
   https://github.com/stellar-registry/ui/pull/123: governance form to request a named account in
   the root registry (merged December 11)
+- https://github.com/stellar-registry/ui/issues/105, addressed by
+  https://github.com/stellar-registry/ui/pull/120: account names shown for Wasm authors and contract
+  deployers (merged December 14)
 - https://github.com/stellar-registry/contracts/issues/61, closed with a
   [pre-SEP discussion](https://github.com/orgs/stellar/discussions/2070) on on-chain name resolution
   for Stellar addresses
 
 **⚠️ Pending:**
 
-- https://github.com/stellar-registry/ui/issues/105, display account names wherever accounts appear
-  - https://github.com/stellar-registry/ui/pull/120 (merged December 14), names for Wasm authors and
-    contract deployers
 - https://github.com/stellar-registry/ui/issues/107, partner teams register names for their
   accounts: not started; no account names registered on mainnet yet
 - https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert: not
