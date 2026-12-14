@@ -1220,15 +1220,21 @@ Description:
   off until they set their own registry variables, so the template itself doesn't publish. To
   support it, https://github.com/stellar-registry/actions/pull/31 (in actions v2.3.0) moved the
   default scaffold to 0.0.34.
+- [actions v2.3.0](https://github.com/stellar-registry/actions/releases/tag/v2.3.0):
+  https://github.com/stellar-registry/actions/issues/17, closed by
+  https://github.com/stellar-registry/actions/pull/30: hand-dispatched mainnet publish that only
+  promotes a Wasm already published on testnet with the same name, version, and hash, plus `dry_run`
+  for `registry-publish` and `registry-upgrade`
+- OpenZeppelin Wasms: https://github.com/stellar-registry/oz-combined-wasms/issues/4 closed by
+  https://github.com/stellar-registry/oz-combined-wasms/pull/7, which releases and publishes all 31
+  Wasms with `registry-publish-assets`. Its first run published v0.8.0 to testnet and mainnet under
+  `oz/`, now authored by a dedicated CI key instead of Aha's account
 
 **⚠️ Pending:**
 
-- https://github.com/stellar-registry/actions/issues/17, human-initiated mainnet publish/deploy step
 - https://github.com/stellar-registry/actions/pull/19 (open), checksum release-path binaries, bind
   publish provenance
 - Adoption:
-  - https://github.com/stellar-registry/oz-combined-wasms/issues/4 (open PR
-    https://github.com/stellar-registry/oz-combined-wasms/pull/2)
   - https://github.com/nidohq/nido/issues/239
   - https://github.com/stellar-registry/perch/issues/113
   - https://github.com/Moonlight-Protocol/soroban-core/issues/51
