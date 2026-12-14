@@ -1213,6 +1213,12 @@ Description:
   than calling the workflow)
 - XOXNO, beyond the planned list: https://github.com/XOXNO/rs-lending-xlm/pull/216 publishes release
   Wasms with stellar-registry/actions (see D1)
+- Scaffold Stellar's frontend template: https://github.com/stellar-scaffold/ui/issues/280 closed by
+  https://github.com/stellar-scaffold/ui/pull/291, which releases `guess-the-number` with
+  `contract-release`, publishes it with `registry-publish-assets` once the repo opts in, and adds a
+  manual `registry-upgrade` workflow. Projects created from the template inherit both workflows. To
+  support it, https://github.com/stellar-registry/actions/pull/31 (in actions v2.3.0) moved the
+  default scaffold to 0.0.34. First workflow run waits on the template's next release tag.
 
 **⚠️ Pending:**
 
@@ -1220,7 +1226,6 @@ Description:
 - https://github.com/stellar-registry/actions/pull/19 (open), checksum release-path binaries, bind
   publish provenance
 - Adoption:
-  - https://github.com/stellar-scaffold/ui/issues/280
   - https://github.com/stellar-registry/oz-combined-wasms/issues/4 (open PR
     https://github.com/stellar-registry/oz-combined-wasms/pull/2)
   - https://github.com/nidohq/nido/issues/239
