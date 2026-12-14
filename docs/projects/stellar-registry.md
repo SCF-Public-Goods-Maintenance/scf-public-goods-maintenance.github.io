@@ -1053,6 +1053,9 @@ Description:
   named accounts to mainnet; on testnet the root, `unverified`, and `oz` are on v0.9.0, the root
   through a Tansu proposal
 - Indexer `/v1/accounts` API live on mainnet
+- https://github.com/stellar-registry/ui/issues/106, closed by
+  https://github.com/stellar-registry/ui/pull/123: governance form to request a named account in
+  the root registry (merged December 11)
 - https://github.com/stellar-registry/contracts/issues/61, closed with a
   [pre-SEP discussion](https://github.com/orgs/stellar/discussions/2070) on on-chain name resolution
   for Stellar addresses
@@ -1062,8 +1065,6 @@ Description:
 - https://github.com/stellar-registry/ui/issues/105, display account names wherever accounts appear
   - https://github.com/stellar-registry/ui/pull/120 (ready for review), names for Wasm authors and
     contract deployers
-- https://github.com/stellar-registry/ui/issues/106, governance form to request a named account
-  - https://github.com/stellar-registry/ui/pull/123 (ready for review)
 - https://github.com/stellar-registry/ui/issues/107, partner teams register names for their
   accounts: not started; no account names registered on mainnet yet
 - https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert: not
@@ -1198,6 +1199,10 @@ Description:
 - [actions v2.1.2](https://github.com/stellar-registry/actions/releases/tag/v2.1.2):
   https://github.com/stellar-registry/actions/pull/27, skip a Wasm identical to its latest
   published version instead of failing; XOXNO pins this release (see D1)
+- [actions v2.2.0](https://github.com/stellar-registry/actions/releases/tag/v2.2.0):
+  https://github.com/stellar-registry/actions/issues/16, closed by
+  https://github.com/stellar-registry/actions/pull/29: reusable `registry-upgrade` workflow upgrades
+  a named contract to a Wasm version already published in the same registry
 - Adopted in Registry's own contracts: https://github.com/stellar-registry/contracts/pull/72
 - Partially adopted in Perch: https://github.com/stellar-registry/perch/pull/128 uses the release and
   publish workflows, pinned to a pre-v2.0.0 commit on `main`; repin to a release and contract upgrade
@@ -1211,7 +1216,6 @@ Description:
 
 **⚠️ Pending:**
 
-- https://github.com/stellar-registry/actions/issues/16, contract `upgrade` workflow step
 - https://github.com/stellar-registry/actions/issues/17, human-initiated mainnet publish/deploy step
 - https://github.com/stellar-registry/actions/pull/19 (open), checksum release-path binaries, bind
   publish provenance
