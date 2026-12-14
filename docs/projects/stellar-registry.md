@@ -1206,7 +1206,7 @@ Description:
 - Adopted in Registry's own contracts: https://github.com/stellar-registry/contracts/pull/72
 - Adopted in Perch: https://github.com/stellar-registry/perch/pull/128 uses the release and
   publish workflows, repinned to actions v2.3.0 by https://github.com/stellar-registry/perch/pull/221
-  (https://github.com/stellar-registry/perch/issues/113). Contract upgrade doesn't apply: Perch's
+  (closes https://github.com/stellar-registry/perch/issues/113). Contract upgrade doesn't apply: Perch's
   contracts are immutable, and it moves registries by migration
 - Tansu: https://github.com/Consulting-Manao/tansu/issues/255 closed by
   https://github.com/Consulting-Manao/tansu/pull/269, which registers release Wasms on Registry as a
@@ -1237,7 +1237,6 @@ Description:
   publish provenance
 - Adoption:
   - https://github.com/nidohq/nido/issues/239
-  - https://github.com/stellar-registry/perch/issues/113
   - https://github.com/Moonlight-Protocol/soroban-core/issues/51
 
 <!-- markdownlint-enable MD034 -->
