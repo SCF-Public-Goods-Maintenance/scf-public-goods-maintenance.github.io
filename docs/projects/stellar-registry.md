@@ -990,9 +990,6 @@ Description:
 
 - https://github.com/nidohq/nido/issues/238, register a Nido wallet under a name, resolvable on
   rgstry.xyz and from the CLI
-- https://github.com/stellar-registry/cli/issues/92, let smart accounts sign the `account` commands;
-  blocked upstream on https://github.com/stellar/stellar-cli/issues/2762 (a first fix,
-  https://github.com/stellar/stellar-cli/pull/2881, was closed in favor of evolving the approach)
 
 #### ⏳ D5: Named G-addresses, from contract to ecosystem (follow-on from Q3 D8)
 
