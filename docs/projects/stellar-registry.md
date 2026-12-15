@@ -1097,7 +1097,7 @@ component PRs merged.
   adopts `register_import!` from stellar-registry v0.1.4, replacing its `#[cfg(test)]` stand-in XLM
   asset (merged November 17)
 
-#### ⏳ D7: Contract Details UI Revamp
+#### ✅ D7: Contract Details UI Revamp
 
 Description:
 
@@ -1108,9 +1108,17 @@ Description:
 >
 > - stellar-registry/ui#94
 
-**⚠️ Pending:**
+**✅ Complete:**
 
-- https://github.com/stellar-registry/ui/issues/94: not started
+Tracking issue https://github.com/stellar-registry/ui/issues/94 closed December 15 once its
+component PRs merged.
+
+- https://github.com/stellar-registry/ui/pull/132, contract version history moved to its own page
+  (https://github.com/stellar-registry/ui/issues/63)
+- https://github.com/stellar-registry/ui/pull/133, Contract Explorer moved to its own page
+  (https://github.com/stellar-registry/ui/issues/101)
+- https://github.com/stellar-registry/ui/pull/135, compact contract page header, with less space
+  taken by metadata (https://github.com/stellar-registry/ui/issues/96)
 
 #### ✅ D8: Fix core `deploy` workflow when using Secure Store
 
