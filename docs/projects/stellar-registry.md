@@ -1231,8 +1231,6 @@ Description:
 
 **⚠️ Pending:**
 
-- https://github.com/stellar-registry/actions/pull/19 (open), checksum release-path binaries, bind
-  publish provenance
 - Adoption:
   - https://github.com/nidohq/nido/issues/239
   - https://github.com/Moonlight-Protocol/soroban-core/issues/51
