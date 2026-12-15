@@ -925,7 +925,7 @@ Stellar.Expert consumes.
   and
   [`root/oz`](https://stellar.expert/explorer/public/contract/CA4RR2L5P76IXTIHWNWBJYP2HDAD2NWURI67KTWVBMLSRXG6LQI22ZVR)
 
-#### ⏳ D3: Developer outreach & education
+#### ✅ D3: Developer outreach & education
 
 Description:
 
@@ -950,13 +950,9 @@ Description:
   Developers Meeting (the weekly community call):
   [meeting notes](https://developers.stellar.org/meetings/2026/11/12),
   [recording](https://www.youtube.com/watch?v=zTZtF1jL2H0) (@chadoh, @pselle)
-
-**⚠️ Pending:**
-
-- https://github.com/stellar-registry/ui/issues/104, monthly Office Hours
-  - First Office Hours [scheduled for Nov 17](https://luma.com/kzhl15rc)
-  - Find out about future Office Hours on
-    [The Aha Company's Luma](https://luma.com/calendar/cal-Twp1yF7MtWoAjrc)
+- https://github.com/stellar-registry/ui/issues/104, monthly Office Hours:
+  [November 17](https://luma.com/kzhl15rc) and [December](https://luma.com/fc8gg0ou); future sessions
+  on [The Aha Company's Luma](https://luma.com/calendar/cal-Twp1yF7MtWoAjrc)
 
 #### ⏳ D4: Smart account support in the `account` namespace
 
