@@ -891,7 +891,7 @@ Description:
   `governance` to follow on a re-run
 - a second partner project
 
-#### ⏳ D2: Help Community Projects Show Registry Info
+#### ✅ D2: Help Community Projects Show Registry Info
 
 Description:
 
@@ -912,6 +912,10 @@ Description:
 
 **✅ Complete:**
 
+Tracking issue https://github.com/stellar-registry/indexer/issues/50 closed December 15.
+Stellar.Expert is closed source, so the Registry side of the work is linked here: the indexer APIs
+Stellar.Expert consumes.
+
 - https://github.com/stellar-registry/indexer/pull/52, API keys that let trusted consumers
   (Stellar.Expert first) bypass the `/v1` rate limit
 - https://github.com/stellar-registry/indexer/pull/55, `/v1/changes` feed for bulk sync
@@ -920,12 +924,6 @@ Description:
   [`soroswap/router`](https://stellar.expert/explorer/public/contract/CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH)
   and
   [`root/oz`](https://stellar.expert/explorer/public/contract/CA4RR2L5P76IXTIHWNWBJYP2HDAD2NWURI67KTWVBMLSRXG6LQI22ZVR)
-
-**⚠️ Pending:**
-
-- https://github.com/stellar-registry/indexer/issues/50: contract names are live on Stellar.Expert
-  contract pages; Wasm names and versions are not yet shown with Wasm hashes (including in contract
-  version history)
 
 #### ⏳ D3: Developer outreach & education
 
