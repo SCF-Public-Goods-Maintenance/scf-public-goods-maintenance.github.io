@@ -1225,6 +1225,14 @@ Description:
   https://github.com/stellar-registry/oz-combined-wasms/pull/7, which releases and publishes all 31
   Wasms with `registry-publish-assets`. Its first run published v0.8.0 to testnet and mainnet under
   `oz/`, now authored by a dedicated CI key instead of Aha's account
+- Successful workflow runs on Aha repos:
+  - Registry contracts, registry-v0.9.0 built and published:
+    https://github.com/stellar-registry/contracts/actions/runs/46766125357
+  - Perch, `perch-mldsa-verifier` v0.2.0 built and published:
+    https://github.com/stellar-registry/perch/actions/runs/48364822478
+  - OpenZeppelin Wasms, all 31 v0.8.0 Wasms published on testnet
+    (https://github.com/stellar-registry/oz-combined-wasms/actions/runs/49370420607) and mainnet
+    (https://github.com/stellar-registry/oz-combined-wasms/actions/runs/49378566566)
 
 **⚠️ Pending:**
 
