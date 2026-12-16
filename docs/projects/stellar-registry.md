@@ -889,7 +889,8 @@ Description:
 - XOXNO's v2.1.0 Wasms on mainnet: 5 of 9 published (`aggregator`, `pool`, `position_nft`,
   `price_aggregator`, `xoxno-oracle-adapter`); `controller`, `curator`, `defindex_strategy`, and
   `governance` to follow on a re-run
-- a second partner project
+- a second partner project: Palta Labs (Soroswap, DeFindex), pending their confirmation to transfer
+  admin of their subregistries to them
 
 #### ✅ D2: Help Community Projects Show Registry Info
 
