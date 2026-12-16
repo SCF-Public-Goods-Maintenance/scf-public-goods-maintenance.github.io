@@ -1058,8 +1058,8 @@ Description:
 
 - https://github.com/stellar-registry/ui/issues/107, partner teams register names for their
   accounts: not started; no account names registered on mainnet yet
-- https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert: not
-  started
+- https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert: moved to
+  Q1 2027, following the contract names Stellar.Expert shipped for #50
 
 #### ✅ D6: Simplify `import_contract!` testing
 
