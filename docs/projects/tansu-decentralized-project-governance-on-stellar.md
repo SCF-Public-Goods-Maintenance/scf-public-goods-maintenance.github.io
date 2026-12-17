@@ -168,8 +168,8 @@ Proof of completion:
   [`e2b836b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/e2b836b86addc2641c112ee70f581c6190e3b222).
   Promotion approved on testnet:
   [Member #3 to Pilot](https://testnet.tansu.dev/proposal/?id=0&name=stellarmembers4). We are
-  rethinking how promotions work, with operators setting NG scores and two roles in place of four, so
-  mainnet waits for that.
+  rethinking how promotions work, with operators setting NG scores and only two roles, so mainnet
+  waits for that.
 - Neurons: decided on the membership side, which now holds the scores
   [33d6cff](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/33d6cff5b33baf6171b686f51167eeb302407cd4).
 - Security: a further audit run, its fixes deployed and the contracts upgraded on mainnet
