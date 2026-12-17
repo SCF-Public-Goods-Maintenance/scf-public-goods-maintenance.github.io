@@ -953,7 +953,7 @@ Description:
   [November 17](https://luma.com/kzhl15rc) and [December](https://luma.com/fc8gg0ou); future sessions
   on [The Aha Company's Luma](https://luma.com/calendar/cal-Twp1yF7MtWoAjrc)
 
-#### ⏳ D4: Smart account support in the `account` namespace
+#### ✅ D4: Smart account support in the `account` namespace
 
 Description:
 
@@ -981,10 +981,13 @@ Description:
 - Released in
   [registry-v0.7.0](https://github.com/stellar-registry/contracts/releases/tag/registry-v0.7.0)
 
-**⚠️ Pending:**
-
-- https://github.com/nidohq/nido/issues/238, register a Nido wallet under a name, resolvable on
-  rgstry.xyz and from the CLI
+- https://github.com/nidohq/nido/issues/238, register Nido wallets under a name: our contribution is
+  ready for review and the issue stays open with the Nido team, who plan to follow up in early Q1
+  2027
+  - https://github.com/nidohq/nido/issues/461, proposal
+  - https://github.com/nidohq/nido/pull/450, request a Nido's name in Registry from the wallet
+  - https://github.com/nidohq/nido/pull/454, contract policy that approves `nido/` registrations
+    matching a Nido name
 
 #### ⏳ D5: Named G-addresses, from contract to ecosystem (follow-on from Q3 D8)
 
@@ -1146,7 +1149,7 @@ Description:
 - The same PR closes https://github.com/stellar-registry/cli/issues/118, `deploy` failing when a
   constructor requires auth from an address other than the source account
 
-#### ⏳ D9: `stellar-registry/actions` maturation & adoption
+#### ✅ D9: `stellar-registry/actions` maturation & adoption
 
 Description:
 
@@ -1239,11 +1242,10 @@ Description:
   - OpenZeppelin Wasms, all 31 v0.8.0 Wasms published on testnet
     (https://github.com/stellar-registry/oz-combined-wasms/actions/runs/49370420607) and mainnet
     (https://github.com/stellar-registry/oz-combined-wasms/actions/runs/49378566566)
-
-**⚠️ Pending:**
-
-- https://github.com/Moonlight-Protocol/soroban-core/issues/51, Moonlight adoption: draft
-  https://github.com/Moonlight-Protocol/soroban-core/pull/52
+- Moonlight: https://github.com/Moonlight-Protocol/soroban-core/pull/52 (draft) is our contribution
+  toward https://github.com/Moonlight-Protocol/soroban-core/issues/51, publishing Wasms to a
+  `moonlight/` registry and adding an upgrade workflow. The issue stays open until Moonlight adopts
+  it
 
 <!-- markdownlint-enable MD034 -->
 
