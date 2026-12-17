@@ -814,6 +814,11 @@ Extra details from
 
 ### 2026 Q4
 
+| Budget allocation | Reserved | Actual  |
+| ----------------- | -------- | ------- |
+| Maintenance       | $12,500  | $15,000 |
+| Other             | $37,500  | $35,000 |
+
 #### ✅ D1: Help Community Projects Use Registry Internally
 
 Description:
