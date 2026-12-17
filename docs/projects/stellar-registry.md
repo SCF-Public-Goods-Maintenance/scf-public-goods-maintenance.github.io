@@ -836,7 +836,7 @@ Extra details from
 
 ### 2026 Q4
 
-#### ⏳ D1: Help Community Projects Use Registry Internally
+#### ✅ D1: Help Community Projects Use Registry Internally
 
 Description:
 
@@ -881,16 +881,14 @@ Description:
   - https://github.com/XOXNO/rs-lending-xlm/pull/256, publish to Registry in its own workflow
   - https://github.com/XOXNO/rs-lending-xlm/pull/284, bump to actions v2.1.1
   - https://github.com/XOXNO/rs-lending-xlm/pull/295, bump to actions v2.1.2
-- XOXNO's v2.1.0 Wasms published on testnet as `xoxno/<contract>`
-
-**⚠️ Pending:**
-
-- https://github.com/stellar-registry/ui/issues/102 (tracking issue)
-- XOXNO's v2.1.0 Wasms on mainnet: 5 of 9 published (`aggregator`, `pool`, `position_nft`,
-  `price_aggregator`, `xoxno-oracle-adapter`); `controller`, `curator`, `defindex_strategy`, and
-  `governance` to follow on a re-run
-- a second partner project: Palta Labs (Soroswap, DeFindex), pending their confirmation to transfer
-  admin of their subregistries to them
+- XOXNO's v2.1.0 Wasms published on testnet as `xoxno/<contract>`, and 5 of 9 on mainnet
+  (`aggregator`, `pool`, `position_nft`, `price_aggregator`, `xoxno-oracle-adapter`); the rest follow
+  on XOXNO's next publish run
+- Palta Labs (Soroswap, DeFindex): `soroswap` and `defindex` subregistries handed over on testnet and
+  mainnet December 17. Palta is admin and manager of all four, owns every entry in them, and owns
+  both names in each root registry
+- Tracking issue https://github.com/stellar-registry/ui/issues/102 closed December 17 with both
+  partners onboarded
 
 #### ✅ D2: Help Community Projects Show Registry Info
 
