@@ -28,8 +28,8 @@ projects._
 | **First Released**      | October 2025                                                                                       |
 | **Intake**              | <https://github.com/SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io/issues/88> |
 | **Budget Requested**    | $50,000                                                                                            |
-| **Maintenance Reserve** | $12,000                                                                                            |
-| **Other**               | $38,000                                                                                            |
+| **Maintenance Reserve** | $20,000                                                                                            |
+| **Other**               | $30,000                                                                                            |
 
 ## Project Description
 
@@ -633,29 +633,28 @@ Proof of completion:
 
 <!-- markdownlint-disable MD034 -->
 
-Q3 made Tansu reliable for its first users. Q4's objective is real use on mainnet. The main goals
-are:
+Q4 put the PG Award and the membership on mainnet. Q1's objective is to run them as a routine: rounds
+that a script tallies and executes, promotions that go through, and a contract that holds a round of
+100 proposals. The main goals are:
 
-1. **PG Award on mainnet:** the first two rounds ran on testnet. The Q4 round runs on Tansu on
-   mainnet, and the Q1 2027 round is set up there too. The Q4 vote takes place at the start of the
-   quarter, so part of this work is funded retroactively. We also take over from SDF and SCF the
-   running of NQG for Public Goods.
+1. **PG Award:** run the Q1 round on mainnet and set up the Q2 round. We operate NG, which gives the
+   Pilots their voting weights, and the round is tallied and executed with our script.
 
-2. **Membership on mainnet:** this is the largest item of the quarter. We bring `stellar-membership`
-   and its promotions to mainnet with SCF's member data, keep that data in sync, and, with SDF, push
-   the updates to Discord, so that roles and voting weights come from one contract.
+2. **Membership:** promotions on their new model, with operators and two roles, go to mainnet. SCF's
+   data and Discord follow the path agreed with SDF, and a member's role and weight show in the Tansu
+   dApp.
 
-3. **Governance:** new ways to take part in a vote: delegation, veto, voting on several proposals at
-   once and finalizing on a quorum. They need design and UX work first, and must work with
-   memberships.
+3. **Governance:** release on mainnet what is waiting: execution on a maintainer quorum, vote
+   comments and the removal of token-weighted votes. Make voting on a whole round practical, and
+   settle how the proposer is kept out of their own vote.
 
-4. **Security and maintenance:** close the remaining findings of our pre-audit, get an external
-   audit, operate the new version of the contract on mainnet, and move our releases from GitHub to
-   Radicle.
+4. **Security and operations:** report our service levels from this quarter on, run our CI node,
+   prepare the anonymous votes for post-quantum keys and keep the Audit Bank submission ready for
+   when SDF opens it.
 
 **Conditional:** If
 [Nouns Builder on Stellar](https://communityfund.stellar.org/dashboard/submissions/recinNIkq2DGjZ8Hq)
-is ready, coordinate on NQG/Tansu per their [roadmap](https://hackmd.io/@dan13ram/r123BqdJMl).
+is ready, coordinate on NG/Tansu per their [roadmap](https://hackmd.io/@dan13ram/r123BqdJMl).
 
 <!-- markdownlint-enable MD034 -->
 
@@ -663,108 +662,73 @@ is ready, coordinate on NQG/Tansu per their [roadmap](https://hackmd.io/@dan13ra
 
 <!-- markdownlint-disable MD034 -->
 
-The maintenance reserve of $12,000 covers the work that arrives during the quarter: bug and security
-fixes, dependencies, releases, the operation of the contract on mainnet and user support. The
-deliverables below that add something new make up the **Other** share of $38,000.
+The maintenance reserve of $20,000 covers the work that arrives during the quarter: bug and security
+fixes, dependencies, releases, the operation of the contract, of NG and of our CI node on mainnet,
+the service levels we report and user support. Q4 showed that this work takes more than we reserved.
+The deliverables below that add something new make up the **Other** share of $30,000.
 
 ### D1: Public Goods Award
 
-Tansu hosts the PG Award program, now on mainnet.
-
-- **Q4 round on mainnet:** intake, D&R, on-chain vote on mainnet, open office hours, execution with
+- **Q1 round on mainnet:** intake, D&R, on-chain vote, open office hours, tally and execution with
   SDF Community;
-- **Q1 2027 round:** the project and its voting weights set up on mainnet for the next round;
-- **NQG for Public Goods:** handover from SDF and SCF. We run the NQG that gives the Pilots their
-  voting weights in the program, and the round's project reads it on mainnet;
-- [Conditional **Nouns:**] Nouns Builder NQG alignment if their work is ready
+- **Q2 2027 round:** the project and its voting weights set up on mainnet for the next round;
+- **NG:** we run the contract that gives the Pilots their voting weights, and its operators set the
+  scores;
+- [Conditional **Nouns:**] Nouns Builder NG alignment if their work is ready
   [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
 
-Measure: Q4 vote executed on Tansu on mainnet, with the link to the round; the mainnet project of the
-Q1 2027 round created, with its NQG contract set; the NQG for Public Goods run by us, with the
-handover and its operation documented.
+Measure: Q1 vote executed on Tansu on mainnet, with the link to the round, tallied by the script; the
+mainnet project of the Q2 round created and reading NG; NG scores of the round set by operators, with
+the operation documented.
 
 ### D2: Stellar membership
 
-The membership of the Stellar community,
-[`stellar-membership`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV),
-goes to mainnet. This is the largest deliverable of the quarter.
+- **Promotions on mainnet:** role promotions on their new model, voted by the Pilots on Tansu and
+  applied by an operator, with two roles, Verified and Pilot;
+- [Conditional on SDF **SCF data and Discord:**] SCF's member data kept in sync with the contract,
+  and changes of a membership pushed to Discord, along the path agreed with SDF;
+- **Membership in Tansu:** the role and voting weight of a member shown in the Tansu dApp, on their
+  member page and on their ballots.
 
-- **Mainnet deployment:** the membership contract and its app, with SDF;
-- **Member data:** existing members moved from the current source of truth, and SCF's data kept in
-  sync with the contract afterwards;
-- [Conditional on SDF **Discord:**] changes of a membership, such as a new role, pushed to Discord;
-- **Promotions:** role promotions voted by the Pilots on Tansu, in the `stellarmembers` project,
-  weighed by their NQG;
-- **Membership integration:** the roles and voting weights of a member shown and used in the Tansu
-  dApp;
-- **Neurons:** decide whether the contract holds the individual neurons of a member next to their NQG
-  score
-  [33d6cff](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/33d6cff5b33baf6171b686f51167eeb302407cd4).
-
-Measure: contract deployed on mainnet with members minted, with SDF; SCF's data in sync with the
-contract, with the sync documented; one promotion voted on Tansu in `stellarmembers` and applied by
-the contract; the roles and voting weights of members shown in the Tansu dApp; the decision on
-neurons documented; conditional on SDF, a role change on the contract reflected on Discord. Failing
-the mainnet deployment, the same on testnet.
+Measure: one promotion voted on Tansu on mainnet and applied; a member's role and weight shown in the
+Tansu dApp; conditional on SDF, SCF's data in sync with the contract and a role change reflected on
+Discord, documented.
 
 ### D3: Governance features
 
-Delegation, veto, batch voting and quorum change how people take part in a vote. They need design and
-UX work before code, and must work with the memberships of D2.
-
-- **Delegation:** a member delegates their voting weight to another member, with a cap on the weight
-  one member can receive and no re-delegation
-  [159e843](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/159e843c44e7bbf3619422e43b7f3a861f26544c);
-- **Veto:** a way to stop a proposal before it executes. A veto can only reject a proposal, never
-  pass one, and has its own event
-  [4ba4877](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/4ba4877b0867f5e97033b3821d9a913507eb3c65);
-- **Batch voting:** vote on several proposals at once, as a PG Award round needs. This takes a router
-  contract
+- **Release:** a new version of the contract on mainnet, with execution on a maintainer quorum, vote
+  comments and without token-weighted votes;
+- **Batch voting:** a round of 100 proposals voted in a few transactions. The findings of Q4 point to
+  a router contract and the voters of a proposal stored one entry per voter
   [5e66d44](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/5e66d444403b940e78213acf9dbecb789dde49de);
-- **Quorum:** a proposal can be finalized before the end of its voting period once a quorum is
-  reached, with limits so that this does not become an attack vector
-  [ac49183](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ac49183173e1d1c2246a19b5658a0b1bb0b1546a);
-- **Governance settings in the dApp:** voting period and execution delay of a project
-  [0f54f01](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/0f54f017a2f2a0c508fb9c8a0a7c5c18ac56e4ca);
-- **Proposal page:** outcome calls simulated while the form is filled, so that a wrong call is caught
-  before the vote and not at execution
-  [026f31d](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/026f31d802030870ae4fa81d1161db106fe96461);
-- [Stretch **Redesign:**] a UX/UI audit of the whole dApp with help from the community, and a global
-  redesign from its findings.
+- **Conflicts of interest:** decide how the proposer of a proposal is kept out of its vote, and
+  implement it;
+- **dApp:** the issues of maintainers and project pages raised in Q4: maintainer labels, logos on
+  light and dark backgrounds, the project settings buttons
+  [ac17902](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ac179024e83d2419c5d26d13399a97dec4691995),
+  [ba4e1ed](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ba4e1edf0f94f28ce3cf977534d0a060535a1dd5),
+  [45ea0c7](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/45ea0c7f9a28b24cfb672084f79029ac741c8b7f).
 
-Measure: a design for delegation, veto, batch voting and quorum, each with its UX and its link with
-memberships, published and discussed; at least one of the four usable on testnet from the dApp; the
-two settings editable in the dApp; outcome simulation in the form live on the dApp. Stretch: the
-UX/UI audit published, with the redesign it leads to.
+Measure: the release live on mainnet, with its upgrade transactions linked; batch voting usable on
+testnet from the dApp, with a round of 100 proposals measured; the decision on proposer conflicts
+documented and live on testnet; the three dApp issues closed.
 
 ### D4: Maintenance, Security and Operations
 
-- **Token-weighted votes removed:** every project takes its voting weights from badges or from its
-  own NQG contract. A project that wants token weight points to a contract that locks the tokens and
-  answers a weight. Tansu then never handles assets for governance: only the deposits against spam
-  transit through the contract;
-- **Conflicts of interest:** the proposer of a proposal is added to its conflicts of interest
-  automatically, so they cannot vote on their own proposal;
-- **Tally:** a script runs the tally phase for all the proposals of a round, instead of one proposal
-  at a time by hand;
-- **External audit:** submission to the Audit Bank;
-- **Mainnet:** operate the new version of the contract, with its first projects registered and
-  voting, and extend the TTL of its entries before they lapse;
+- **Service levels:** our SLOs and continuity obligations filed, and reported for the quarter;
+- **CI node:** our self-hosted Radicle CI node, set up with Ansible and shared through
+  `radicle-ci-cd`, runs the checks and releases of Tansu and of the membership;
+- **Post-quantum:** a design to move the keys of anonymous votes from RSA to ML-KEM, with one payload
+  per ballot as ML-KEM ciphertexts are larger
+  [96167d8](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/96167d87dfc5187f25372a497cbb9ba31108734b);
+- **External audit:** the Audit Bank submission, once SDF opens it, prepared by our audit runs;
+- **Mainnet:** operate the contract and extend the TTL of its entries before they lapse;
 - **Dependencies:** Soroban SDK, Stellar JS, CI deps kept current;
-- **Drips Wave:** continue to promote Stellar and the Drips Wave platform;
-- **Releases from Radicle:** publishing is tied to GitHub today. The release jobs move to our Radicle
-  CI, and releases are published on Radicle with their artifacts
-  [d6f5bd9](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/d6f5bd9103d5b6eb84e0269c469ad1aec885e12c);
-- **Stellar Registry:** each release of the contract is published on the Stellar Registry by the
-  release job
-  [c28ee8f](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/c28ee8fc7fe83d514e5a67024a6f35d779364649).
+- **Drips Wave:** continue to promote Stellar and the Drips Wave platform.
 
-Measure: token-weighted proposals removed from the contract and the dApp, with a documented example
-of an NQG contract backed by locked tokens; proposers added to the conflicts of interest of their
-proposals without a manual step; the tally of a round run by the script; Audit Bank submission made;
-mainnet transactions of a project registration and of a vote linked; TTL extension transactions
-linked; dependencies up-to-date; one release published from the Radicle CI with its artifacts, and
-present on the Stellar Registry.
+Measure: SLO report in the Q1 deliverables; releases of Tansu and of the membership checked on our CI
+node; the post-quantum design published and discussed; the Audit Bank submission made if SDF opened
+it; dependencies up-to-date.
 
 <!-- markdownlint-enable MD034 -->
 
