@@ -1055,7 +1055,9 @@ Description:
 - https://github.com/stellar-registry/contracts/issues/61, closed with a
   [pre-SEP discussion](https://github.com/orgs/stellar/discussions/2070) on on-chain name resolution
   for Stellar addresses
-- Account names announced in the Stellar Developers Discord on December 17 (@pselle):
+- Account names
+  [announced in the Stellar Developers Discord](https://discord.com/channels/897514728459468821/966788672164855829/1583194923354554490)
+  on December 17 (@pselle):
   ![Discord post announcing account names in Stellar Registry](../assets/images/stellar-registry-2026q4-account-names-announcement.png)
 
 **⚠️ Pending:**
