@@ -346,7 +346,7 @@ Description from last quarter:
 
 Proof of completion:
 
-- https://scaffoldstellar.org/docs/registry — the Registry Guide is live (overview,
+- https://stellarscaffold.org/docs/registry — the Registry Guide is live (overview,
   verified/unverified registries, name resolution, publish/deploy CLI usage) and linked as "Guide"
   from the rgstry.xyz nav
 - https://github.com/stellar-registry/ui/pull/6 — in-UI usage guides for the import macros, shown on
