@@ -969,7 +969,7 @@ Description:
   - https://github.com/nidohq/nido/pull/454, contract policy that approves `nido/` registrations
     matching a Nido name
 - Proven on testnet on December 17 with a passkey Nido wallet running a local build of
-  nidohq/nido#450 plus fixes not yet in the PR: the wallet
+  nidohq/nido#450: the wallet
   [preauthorized its name](https://stellar.expert/explorer/testnet/tx/137273098ea7069e7cd518bd6a25aa80347942f9ea88c55209a61056cf9aaa77),
   the `nido/` manager
   [registered it](https://stellar.expert/explorer/testnet/tx/100dfa353e4fd1953db674c178c7e4584fe3b6bd1d6eebcd90338f4e7acd7ebc),
