@@ -102,6 +102,10 @@ mode, and new project, proposal and member pages. The upload worker was hardened
 for a transaction that landed, checks every block it stores, and limits uploads per account. A
 security policy and `security.txt` are published.
 
+Part of the quarter went to work that was not planned: NQG was reworked as NG, a contract of our own
+whose scores operators set, the Public Goods round moved onto it, and we set up a self-hosted Radicle
+CI node with Ansible, shared with other projects through `radicle-ci-cd`.
+
 I kept taking part in the Drips Waves. Eleven `Stellar Wave` issues were closed this quarter, 58 in
 total.
 
@@ -113,10 +117,10 @@ total.
 
 ### 2026 Q4
 
-| Budget allocation | Reserved | Actual |
-| ----------------- | -------- | ------ |
-| Maintenance       | $12,000  | TODO   |
-| Other             | $38,000  | TODO   |
+| Budget allocation | Reserved | Actual  |
+| ----------------- | -------- | ------- |
+| Maintenance       | $12,000  | $25,000 |
+| Other             | $38,000  | $25,000 |
 
 #### Q4 D1: Public Goods Award
 
@@ -140,7 +144,7 @@ Proof of completion:
   [`984cc51`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/984cc51a4998d84b4ab8c8ad8060b2d436486f91).
   A zkVM prover of the scores was contributed
   [`1137d7f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/1137d7f111ed8d3865d3226a6376d09963e59225).
-- Q1 2027 round: TODO, the mainnet project is not created yet.
+- Q1 2027 round: TODO, the mainnet project and its link.
 - Nouns Builder: postponed, their work is not ready
   [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
 
@@ -163,13 +167,15 @@ Proof of completion:
   A Pilot can explain their vote with a comment
   [`e2b836b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/e2b836b86addc2641c112ee70f581c6190e3b222).
   Promotion approved on testnet:
-  [Member #3 to Pilot](https://testnet.tansu.dev/proposal/?id=0&name=stellarmembers4). TODO: none on
-  mainnet yet.
+  [Member #3 to Pilot](https://testnet.tansu.dev/proposal/?id=0&name=stellarmembers4). We are
+  rethinking how promotions work, with operators setting NG scores and two roles in place of four, so
+  mainnet waits for that.
 - Neurons: decided on the membership side, which now holds the scores
   [33d6cff](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/33d6cff5b33baf6171b686f51167eeb302407cd4).
 - Security: a further audit run, its fixes deployed and the contracts upgraded on mainnet
   [`47b4047`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/47b40472e179a7c241fe0ff8cb4cb233895fa704).
-- TODO: SCF data kept in sync, membership shown in the Tansu dApp, Discord (conditional on SDF).
+- SCF data sync and Discord: held by a legal question. We have a path forward and keep working on it
+  with SDF. The membership is not shown in the Tansu dApp yet.
 
 #### Q4 D3: Governance features
 
@@ -189,8 +195,9 @@ Proof of completion:
 - Batch voting: the findings published on the issue: limits per transaction, a router on today's
   contract, and what a round of 100 proposals needs
   [5e66d44](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/5e66d444403b940e78213acf9dbecb789dde49de).
-- Delegation: TODO
-  [159e843](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/159e843c44e7bbf3619422e43b7f3a861f26544c).
+- Delegation: discussed and set aside for now
+  [159e843](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/159e843c44e7bbf3619422e43b7f3a861f26544c):
+  trusting a delegate does not extend to whom they trust, and the design is not settled.
 - Governance settings: voting period and execution delay editable in the dApp
   [`08c95bf`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/08c95bf0baa8d9741420f6cb2ae1a69e28b41424).
 - Outcome simulation: each outcome call is simulated in the form as the executor makes it, and a call
@@ -221,7 +228,7 @@ Proof of completion:
   [`53b618d1…`](https://stellar.expert/explorer/public/tx/53b618d1fd67b066c57085d5e0a55377c4f1ad74cada036fe0548d59a8bd9a1a)
   and the contract unpaused
   [`1265af79…`](https://stellar.expert/explorer/public/tx/1265af79bda548c5f119c893e0d38debfdb8ddec5a4f892b3abeb0bc835dc5d3).
-  TODO: TTL extension.
+  No TTL extension was needed this quarter.
 - Releases from Radicle: built in a pinned container and checked as a Radicle job before the tag
   [`673eab5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/673eab59027f1a029b3d585fc062a81820c83cf2),
   [`cd7677d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/cd7677d46c87b51ea83277c9cacfcca9101903fe).
@@ -237,8 +244,9 @@ Proof of completion:
   [`8165374`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/816537493cbe6664c2407ea15f9df4625d5d0f82).
 - Conflicts of interest: a script lists the votes cast by addresses declared as conflicted
   [`5c2fd77`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/5c2fd7704d985347a13b3272a98d69d5eace661b).
-  TODO: proposer added automatically.
-- Token-weighted votes: TODO.
+  Adding the proposer automatically was worked on but not decided: it is a design question more than
+  code.
+- Token-weighted votes: TODO, the commit that removes them.
 - Security: pre-audit of v4
   [`d29c688`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d29c688b268add0a9f5772af3ea36e25965b7985);
   upload worker hardened
@@ -246,7 +254,11 @@ Proof of completion:
   [`0b8f922`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/0b8f92276e9ba1cccdddd0d67ea721d6c2b652d7);
   security policy and `security.txt`
   [`d814884`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d8148845a1de84af8656709393a4f7b194679044).
-  TODO: Audit Bank submission.
+  Audit Bank: not submitted, as we were asked to wait. To prepare it, we ran the audits again with
+  AI-assisted reviews
+  [`331f91f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/331f91fe33fb48d9042976c80fd66d8ca66df348),
+  [`352c797`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/352c797142fcc34542f4554f6b8843ea290918d9),
+  [`47b4047`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/47b40472e179a7c241fe0ff8cb4cb233895fa704).
 - Dependencies: Soroban SDK 30
   [`12cbab5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/12cbab551eead96a42fcd0a66ab49d27b19bbb4c),
   updates in one make target
@@ -257,6 +269,27 @@ Proof of completion:
   [#257](https://github.com/Consulting-Manao/tansu/issues/257),
   [#259](https://github.com/Consulting-Manao/tansu/issues/259),
   [#260](https://github.com/Consulting-Manao/tansu/issues/260).
+
+#### Q4 Work not planned
+
+- NG: NQG reworked as NG, one contract of our own whose scores operators set
+  [`dd0f6e3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/dd0f6e31b7033715fcd4b592708baac7561ad0b9),
+  [`e66bd34`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/e66bd34de02cdfe6a4cc5798e2269f46c8510fc1),
+  [`12dd84d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/12dd84de5ebc7d51c1de7bb87401252bede62ee8),
+  [`984cc51`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/984cc51a4998d84b4ab8c8ad8060b2d436486f91).
+- PG migration: the round's project weighs its votes with the membership contract
+  [`253d6da`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/253d6da173c1b1293bae659d3ddc5a64bf3fdbfb),
+  and its ballots are exported before a contract upgrade
+  [`a9c404d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/a9c404d375721b78f22a15e02f236d74c5a7a641).
+- CI node: a self-hosted Radicle CI node, set up with Ansible and shared with other projects in
+  [`radicle-ci-cd`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD)
+  [`651cbcd`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD/commits/651cbcd08160c5ec99749d660048f6f0acdf5a6a),
+  [`078e0c5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD/commits/078e0c5487dd53ecc5f3d5162ddc73580f685040),
+  [`6dd8ec2`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD/commits/6dd8ec27f02bf034d2b531f9a4fb50799d716d67),
+  [`fe31a86`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD/commits/fe31a863d0f6dbe07bd3946b8300d44e88557459).
+- Stroopies: operators control NG scores, and the roles are now two tiers, Verified and Pilot
+  [`12dd84d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/12dd84de5ebc7d51c1de7bb87401252bede62ee8),
+  [`9961b4f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/9961b4f9f39c0f6523edde54b4704150d499e22f).
 
 ### 2026 Q3
 
