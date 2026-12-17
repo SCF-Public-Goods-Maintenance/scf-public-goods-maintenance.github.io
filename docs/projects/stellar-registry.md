@@ -1228,6 +1228,9 @@ Description:
   https://github.com/stellar-registry/oz-combined-wasms/pull/7, which releases and publishes all 31
   Wasms with `registry-publish-assets`. Its first run published v0.8.0 to testnet and mainnet under
   `oz/`, now authored by a dedicated CI key instead of Aha's account
+- Nido: https://github.com/nidohq/nido/issues/239 closed by
+  https://github.com/nidohq/nido/pull/439, which releases Nido's factory and upgrades it through
+  stellar-registry/actions (merged December 17)
 - Successful workflow runs on Aha repos:
   - Registry contracts, registry-v0.9.0 built and published:
     https://github.com/stellar-registry/contracts/actions/runs/46766125357
@@ -1239,9 +1242,8 @@ Description:
 
 **⚠️ Pending:**
 
-- Adoption:
-  - https://github.com/nidohq/nido/issues/239
-  - https://github.com/Moonlight-Protocol/soroban-core/issues/51
+- https://github.com/Moonlight-Protocol/soroban-core/issues/51, Moonlight adoption: draft
+  https://github.com/Moonlight-Protocol/soroban-core/pull/52
 
 <!-- markdownlint-enable MD034 -->
 
