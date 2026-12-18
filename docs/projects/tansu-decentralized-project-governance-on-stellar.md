@@ -233,8 +233,9 @@ Proof of completion:
   [`1265af79…`](https://stellar.expert/explorer/public/tx/1265af79bda548c5f119c893e0d38debfdb8ddec5a4f892b3abeb0bc835dc5d3).
   The contract does not extend its persistent entries by design: the maintainers extend the code and
   the instance. Both are live until about March 2027 (read from the ledger on 18 December). Ballots
-  are now temporary entries that expire after the vote, so voting no longer leaves rent behind
-  [`2652b3d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/2652b3d)
+  are now temporary entries that expire 14 days after the execution time, so a vote leaves no rent to
+  renew
+  [`2652b3d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/2652b3d644dd19a3fdfec1f8974f3dc838521c4c)
 - Releases from Radicle: built in a pinned container and checked as a Radicle job before the tag
   [`673eab5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/673eab59027f1a029b3d585fc062a81820c83cf2),
   [`cd7677d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/cd7677d46c87b51ea83277c9cacfcca9101903fe).
