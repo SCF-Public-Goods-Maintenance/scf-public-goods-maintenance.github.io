@@ -911,8 +911,8 @@ Stellar.Expert consumes.
   [`soroswap/router`](https://stellar.expert/explorer/public/contract/CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH)
   and
   [`root/oz`](https://stellar.expert/explorer/public/contract/CA4RR2L5P76IXTIHWNWBJYP2HDAD2NWURI67KTWVBMLSRXG6LQI22ZVR)
-- Not yet shown on Stellar.Expert (last checked December 9): Wasm names and versions. The APIs above
-  provide them; displaying them is Stellar.Expert's choice
+- Wasm names and versions are not shown on Stellar.Expert. The APIs above provide them, but
+  Stellar.Expert draws Wasm data from several sources and has not set a timeline for showing them
 
 #### ✅ D3: Developer outreach & education
 
