@@ -5,7 +5,7 @@ parent: Public Good Projects
 proposal_issue: 105
 proposer: tupui
 category: "Governance Tools"
-budget: "$30,000 in XLM"
+budget: "$50,000 in XLM"
 health_endpoint: https://app.tansu.dev
 ---
 
@@ -26,9 +26,9 @@ projects._
 | **Membership**          | <https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV>     |
 | **First Released**      | October 2025                                                                                       |
 | **Intake**              | <https://github.com/SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io/issues/88> |
-| **Budget Requested**    | $30,000                                                                                            |
-| **Maintenance Reserve** | $20,000                                                                                            |
-| **Other**               | $10,000                                                                                            |
+| **Budget Requested**    | $50,000                                                                                            |
+| **Maintenance Reserve** | $25,000                                                                                            |
+| **Other**               | $25,000                                                                                            |
 
 ## Project Description
 
@@ -664,10 +664,11 @@ is ready, coordinate on NG/Tansu per their [roadmap](https://hackmd.io/@dan13ram
 
 <!-- markdownlint-disable MD034 -->
 
-The maintenance reserve of $20,000 covers the work that arrives during the quarter: bug and security
+The maintenance reserve of $25,000 covers the work that arrives during the quarter: bug and security
 fixes, dependencies, releases, the operation of the contract, of NG and of our CI node on mainnet,
-the service levels we report and user support. The deliverables below that add something new make up
-the **Other** share of $10,000.
+the service levels we report and user support. This quarter it also carries the operations that
+support the Q1 round while the program changes. The deliverables below that add something new make up
+the **Other** share of $25,000, of which $10,000 are held for D5.
 
 ### D1: Public Goods Award
 
@@ -728,13 +729,22 @@ conflicts documented and live on testnet; the three dApp issues closed.
   per ballot as ML-KEM ciphertexts are larger
   [96167d8](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/96167d87dfc5187f25372a497cbb9ba31108734b);
 - **External audit:** the Audit Bank submission, once SDF opens it, prepared by our audit runs;
-- **Mainnet:** operate the contract and extend the TTL of its entries before they lapse;
+- **Mainnet:** operate the contract and extend the TTL of its instance and code, live until about
+  March 2027, before they lapse;
 - **Dependencies:** Soroban SDK, Stellar JS, CI deps kept current;
 - **Drips Wave:** continue to promote Stellar and the Drips Wave platform.
 
 Measure: SLO report in the Q1 deliverables; releases of Tansu and of the membership checked on our CI
 node; the post-quantum design published and discussed; the Audit Bank submission made if SDF opened
 it; dependencies up-to-date.
+
+### D5: Ad hoc features for the SCF program
+
+- **Ad hoc features:** features that support the changes to the SCF program, scoped with SDF during
+  the quarter.
+
+Measure: the features agreed with SDF delivered and listed in the Q1 deliverables, within the $10,000
+held for them.
 
 <!-- markdownlint-enable MD034 -->
 
