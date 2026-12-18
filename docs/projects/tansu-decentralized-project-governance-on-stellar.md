@@ -153,7 +153,10 @@ Proof of completion:
   The handover of the NQG from SDF and SCF, and how we operate it, are internal documents that we
   cannot share. A zkVM prover of the scores was contributed
   [`1137d7f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/1137d7f111ed8d3865d3226a6376d09963e59225).
-- Q1 2027 round: TODO, the mainnet project and its link.
+- Q1 2027 round: [`stellarpg2027q1`](https://app.tansu.dev/project/?name=stellarpg2027q1) registered
+  on the mainnet contract on 18 December
+  [`0dedd51e…`](https://stellar.expert/explorer/public/tx/0dedd51e30c7e492c2602cd2654dffee1320065a151b207a803ddbff2d12fd65).
+  Its voting weights are not set yet: they come from the membership contract before the vote opens.
 - Nouns Builder: we keep working with the team in the background, and their work is not ready yet.
   More to share later
   [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
