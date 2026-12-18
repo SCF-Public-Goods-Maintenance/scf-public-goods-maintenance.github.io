@@ -60,8 +60,10 @@ from friends and hired a few people along the years mostly to do frontend relate
 Now, I am a Principal Engineer at [The Aha Co](https://www.theaha.co/)
 ([GitHub](https://github.com/theahaco) | [LinkedIn](https://www.linkedin.com/company/aha-labs-dev)).
 We are advising many projects on Stellar as an official integration partner as well as part of the
-architect program. We are more than 15 devs and still growing strong. Depending on the task, I will
-leverage 1 to 2 people from the team. Mostly, but not limited:
+architect program. We are more than 15 devs and still growing strong. Consulting Manao is the
+recipient of the whole award. Aha, or other parties, are contracted by Consulting Manao on a need
+basis, depending on the task. The Aha team members below remain part of the continuity plan of the
+project:
 
 - Chad Ostrowski ([GitHub](https://github.com/chadoh),
   [LinkedIn](https://www.linkedin.com/in/chadoh), Discord @chadoh) on the architecutre and general
@@ -664,8 +666,8 @@ is ready, coordinate on NG/Tansu per their [roadmap](https://hackmd.io/@dan13ram
 
 The maintenance reserve of $20,000 covers the work that arrives during the quarter: bug and security
 fixes, dependencies, releases, the operation of the contract, of NG and of our CI node on mainnet,
-the service levels we report and user support. Q4 showed that this work takes more than we reserved.
-The deliverables below that add something new make up the **Other** share of $30,000.
+the service levels we report and user support. The deliverables below that add something new make up
+the **Other** share of $30,000.
 
 ### D1: Public Goods Award
 
