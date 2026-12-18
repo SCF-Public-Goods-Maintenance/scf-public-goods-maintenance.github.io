@@ -636,8 +636,7 @@ Proof of completion:
 <!-- markdownlint-disable MD034 -->
 
 Q4 brings the PG Award and the membership to mainnet. Q1's objective is to run them as a routine:
-rounds that a script tallies and executes, promotions that go through, and a contract that takes the
-votes of a round of 100 proposals in a handful of transactions. The main goals are:
+rounds that a script tallies and executes and promotions that go through. The main goals are:
 
 1. **PG Award:** run the Q1 round on mainnet and set up the Q2 round. We operate NG, which gives the
    Pilots their voting weights, and the round is tallied and executed with our script.
@@ -649,8 +648,8 @@ votes of a round of 100 proposals in a handful of transactions. The main goals a
    and weight show in the Tansu dApp.
 
 3. **Governance:** release on mainnet what is waiting: execution on a maintainer quorum, vote
-   comments and the removal of token-weighted votes. Make voting on a whole round practical, and
-   settle how the proposer is kept out of their own vote.
+   comments and the removal of token-weighted votes. Settle how the proposer is kept out of their own
+   vote.
 
 4. **Security and operations:** report our service levels from this quarter on, run our CI node,
    prepare the anonymous votes for post-quantum keys and keep the Audit Bank submission ready for
@@ -710,12 +709,6 @@ in sync with the contract and a role change reflected on Discord, documented.
 
 - **Release:** a new version of the contract on mainnet, with execution on a maintainer quorum, vote
   comments and without token-weighted votes;
-- **Batch voting:** a round of 100 proposals voted in as few transactions as the network limits
-  allow: a router contract, the voters of a proposal stored one entry per voter and one encrypted
-  payload per anonymous vote. The findings of Q4 measure 3 to 10 transactions at 200 voters per
-  proposal. A ballot of the whole round in one transaction needs a new storage layout and a validity
-  proof, and is not part of this quarter
-  [5e66d44](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/5e66d444403b940e78213acf9dbecb789dde49de);
 - **Conflicts of interest:** decide how the proposer of a proposal is kept out of its vote, and
   implement it;
 - **dApp:** the issues of maintainers and project pages raised in Q4: maintainer labels, logos on
@@ -724,10 +717,8 @@ in sync with the contract and a role change reflected on Discord, documented.
   [ba4e1ed](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ba4e1edf0f94f28ce3cf977534d0a060535a1dd5),
   [45ea0c7](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/45ea0c7f9a28b24cfb672084f79029ac741c8b7f).
 
-Measure: the release live on mainnet, with its upgrade transactions linked; batch voting usable on
-testnet from the dApp, with a round of 100 proposals and 200 voters per proposal measured and voted
-in at most 10 transactions; the decision on proposer conflicts documented and live on testnet; the
-three dApp issues closed.
+Measure: the release live on mainnet, with its upgrade transactions linked; the decision on proposer
+conflicts documented and live on testnet; the three dApp issues closed.
 
 ### D4: Maintenance, Security and Operations
 
