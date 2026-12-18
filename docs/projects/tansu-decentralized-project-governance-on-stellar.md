@@ -131,9 +131,15 @@ Proof of completion:
 - Q4 round on mainnet: [`stellarpgq4`](https://app.tansu.dev/project/?name=stellarpgq4&tab=proposals)
   on the mainnet contract
   [`CDXINK2T3P46M4LWK35FVIXXHJ2XHAS4FOVCGVPJ63YV5OVTM24IY5BI`](https://stellar.expert/explorer/public/contract/CDXINK2T3P46M4LWK35FVIXXHJ2XHAS4FOVCGVPJ63YV5OVTM24IY5BI).
-  24 anonymous proposals, 23 approved and executed on 28 and 29 October, one cancelled. 23 projects
+  24 anonymous proposals, created on 21 and 22 October. Voting ended on 28 and 29 October and the
+  proposals were executed on 30 October and 2 November: 23 approved, one cancelled. 23 projects
   approved for $581,100, median ask $20,000 (from $6,600 to $50,000), 28 Pilots voting with a median
-  of 20 per proposal.
+  of 20 per proposal. Mainnet transactions: the project registered on 19 October
+  [`a6590ea9…`](https://stellar.expert/explorer/public/tx/a6590ea9edc8fafb8c1233015a2523617df152c2532d42f4d3f39fabdc87189d),
+  the first proposal created
+  [`c2d59a80…`](https://stellar.expert/explorer/public/tx/c2d59a8037abffbae01d00abb2c78449e395eb24291cf96ce81e41af442a0c18)
+  and an execution on 30 October
+  [`96fb24d2…`](https://stellar.expert/explorer/public/tx/96fb24d2c5495c32e6c4dc24d021322156bd46f4e0ccd6bd56952b881bcaea77).
 - Tally: `tools/tally.py` checks the votes of a whole round off chain, independently of the contract
   and the dApp, and executes the proposals that pass
   [`8165374`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/816537493cbe6664c2407ea15f9df4625d5d0f82).
