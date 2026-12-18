@@ -642,9 +642,11 @@ votes of a round of 100 proposals in a handful of transactions. The main goals a
 1. **PG Award:** run the Q1 round on mainnet and set up the Q2 round. We operate NG, which gives the
    Pilots their voting weights, and the round is tallied and executed with our script.
 
-2. **Membership:** promotions on their new model, with operators and two roles, go to mainnet. SCF's
-   data and Discord follow the path agreed with SDF, and a member's role and weight show in the Tansu
-   dApp.
+2. **Membership:** most of the quarter's work goes to Stroopies, the membership of the Stellar
+   community. A member becomes a Pilot by a promotion that the Pilots vote on Tansu, on mainnet. We
+   settle how the NG is handled for the Q2 round, so that the Pilots vote on the Public Goods Award
+   with their weights. SCF's data and Discord follow the path agreed with SDF, and a member's role
+   and weight show in the Tansu dApp.
 
 3. **Governance:** release on mainnet what is waiting: execution on a maintainer quorum, vote
    comments and the removal of token-weighted votes. Make voting on a whole round practical, and
@@ -685,16 +687,24 @@ the operation documented.
 
 ### D2: Stellar membership
 
-- **Promotions on mainnet:** role promotions on their new model, voted by the Pilots on Tansu and
-  applied by an operator, with two roles, Verified and Pilot;
+[Stroopies](https://stroopies.org), our `stellar-membership` contract and app, is where most of the
+quarter's work goes.
+
+- **Promotion to Pilot:** a Verified member whose NG reaches the minimum asks for Pilot, the Pilots
+  vote on Tansu weighed by their NG, and an operator applies the result, on mainnet, with two roles,
+  Verified and Pilot;
+- **NG for the Q2 round:** decide and document how the NG is handled, who sets the scores and how
+  they are refreshed, and how the weights of the Pilots reach the Q2 round's project, then run it for
+  the round;
 - [Conditional on SDF **SCF data and Discord:**] SCF's member data kept in sync with the contract,
   and changes of a membership pushed to Discord, along the path agreed with SDF;
 - **Membership in Tansu:** the role and voting weight of a member shown in the Tansu dApp, on their
   member page and on their ballots.
 
-Measure: one promotion voted on Tansu on mainnet and applied; a member's role and weight shown in the
-Tansu dApp; conditional on SDF, SCF's data in sync with the contract and a role change reflected on
-Discord, documented.
+Measure: one promotion to Pilot voted on Tansu on mainnet and applied; the way the NG is handled for
+the Q2 round documented, and the Pilots of that round holding their NG on mainnet and read by the Q2
+round's project; a member's role and weight shown in the Tansu dApp; conditional on SDF, SCF's data
+in sync with the contract and a role change reflected on Discord, documented.
 
 ### D3: Governance features
 
