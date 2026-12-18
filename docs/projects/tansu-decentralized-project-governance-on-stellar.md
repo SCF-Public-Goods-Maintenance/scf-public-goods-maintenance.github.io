@@ -713,15 +713,10 @@ in sync with the contract and a role change reflected on Discord, documented.
 - **Release:** a new version of the contract on mainnet, with execution on a maintainer quorum, vote
   comments and without token-weighted votes;
 - **Conflicts of interest:** decide how the proposer of a proposal is kept out of its vote, and
-  implement it;
-- **dApp:** the issues of maintainers and project pages raised in Q4: maintainer labels, logos on
-  light and dark backgrounds, the project settings buttons
-  [ac17902](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ac179024e83d2419c5d26d13399a97dec4691995),
-  [ba4e1ed](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ba4e1edf0f94f28ce3cf977534d0a060535a1dd5),
-  [45ea0c7](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/45ea0c7f9a28b24cfb672084f79029ac741c8b7f).
+  implement it.
 
 Measure: the release live on mainnet, with its upgrade transactions linked; the decision on proposer
-conflicts documented and live on testnet; the three dApp issues closed.
+conflicts documented and live on testnet.
 
 ### D4: Maintenance, Security and Operations
 
