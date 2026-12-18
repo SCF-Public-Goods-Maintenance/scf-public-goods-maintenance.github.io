@@ -679,7 +679,8 @@ the **Other** share of $25,000, of which $10,000 are held for D5.
 ### D1: Public Goods Award
 
 - **Q1 round on mainnet:** intake, D&R, on-chain vote, open office hours, tally and execution with
-  SDF Community;
+  SDF Community, in the project `stellarpg2027q1` registered in Q4, whose voting weights we set from
+  the membership contract before the vote opens;
 - **Q2 2027 round:** the project and its voting weights set up on mainnet for the next round;
 - **NG:** we run the contract that gives the Pilots their voting weights, and its operators set the
   scores;
