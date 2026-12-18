@@ -119,8 +119,8 @@ total.
 
 | Budget allocation | Reserved | Actual  |
 | ----------------- | -------- | ------- |
-| Maintenance       | $12,000  | $25,000 |
-| Other             | $38,000  | $25,000 |
+| Maintenance       | $12,000  | $30,000 |
+| Other             | $38,000  | $20,000 |
 
 #### Q4 D1: Public Goods Award
 
