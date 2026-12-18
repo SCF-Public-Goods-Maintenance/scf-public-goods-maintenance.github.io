@@ -107,12 +107,9 @@ individuals, in order of involvement:
 
 - **Pam Selle** — @pselle • [LinkedIn](https://www.linkedin.com/in/pamelaselle/) • Registry Lead
 - **Willem Wyndham** — @willemneal • [LinkedIn](https://www.linkedin.com/in/willem-wyndham/) • PR
-  review; co-architect; key research (such as on continued `stellar-registry/actions` maturation
-  (D9), Secure Store upstream contributions (D8), and named accounts for both G- and C-addresses
-  (D5))
+  review; co-architect; the registry contract's release pipeline
 - **Chad Ostrowski** — @chadoh • [LinkedIn](https://www.linkedin.com/in/chadoh/) • PR review;
   co-architect; dev outreach & education (D3)
-- **Zach Fedor** — @zachfedor • [LinkedIn](https://www.linkedin.com/in/zachfedor/) • UI Lead
 
 <!-- markdownlint-enable MD034 -->
 
@@ -120,55 +117,41 @@ individuals, in order of involvement:
 
 <!-- markdownlint-disable MD034 -->
 
-In Q3 2026 the Registry finished its mainnet launch and grew from infrastructure you can query into a
-toolkit developers can build with: `import_contract!` shipped in a released crate, rgstry.xyz became
-a full discovery and deployment platform, and the governance machinery we built for Registry was
-adopted upstream by Tansu for every project that uses it.
+In Q4 2026 Registry moved from a tool we ran to one other teams publish through and read from.
 
-**The mainnet launch is complete.** Mainnet data is fully indexed in Goldsky
-(stellar-registry/indexer#25) and served from https://stellar-registry-mainnet.fly.dev/.
-[stellar.rgstry.xyz](https://stellar.rgstry.xyz) is now the primary subdomain (with rgstry.xyz
-redirecting to it), the registry contract is visible on Stellar Expert, and every `stellar registry`
-command works across both testnet and mainnet.
+**Partner teams now run their own registries.** XOXNO publishes its lending Wasms to its own `xoxno`
+subregistry from CI, on testnet and mainnet ([XOXNO/rs-lending-xlm#216][q4-6]). Palta Labs is admin
+and manager of the `soroswap` and `defindex` subregistries on both networks.
 
-**Registry is now composable from Rust.** `import_contract!` is released, documented on
-[crates.io](https://crates.io/crates/stellar-registry) and
-[docs.rs](https://docs.rs/stellar-registry), and covered by unit tests that run on every commit.
-Shipping it took two large re-architectures, the consolidation of the related
-`import_contract_client!` and `import_asset!` macros into the Registry repo, and a new
-[`stellar-registry-name`](https://crates.io/crates/stellar-registry-name) crate. With that release,
-all Stellar Registry crates reached official beta at version 0.1.0. Compile-time safety came with it:
-flagged contracts fail to resolve by default, proven by an integration test
-(stellar-registry/cli#60). The macro also now handles Stellar Asset Contracts, so
-`import_contract!(xlm)` and `import_contract!("circle/usdc")` work for any SAC registered in Registry
-(stellar-registry/cli#64).
+**Registry names appear outside Registry.** Stellar.Expert contract pages show a contract's Registry
+name in the summary and page title, e.g. [`soroswap/router`][q4-1], using a bulk-sync API we built
+for it ([stellar-registry/indexer#55][q4-7]).
 
-**rgstry.xyz became a real discovery platform.** Server-side fuzzy search now covers contracts as
-well as Wasms (stellar-registry/indexer#24), e.g. every mainnet contract matching
-[`kal`](https://stellar.rgstry.xyz/contracts?query=kal). Wasm pages gained a "deploy this Wasm" form
-(stellar-registry/ui#23) and contract pages an embedded Contract Explorer (stellar-registry/ui#24).
-Verified-build (SEP-55) badges from Stellar Expert data now appear on contracts
-(stellar-registry/ui#57), and SEP-58 source-verification fields are surfaced on Wasm and contract
-pages (stellar-registry/indexer#49, stellar-registry/ui#82, stellar-registry/ui#83).
+**Publishing became a reusable workflow.** `stellar-registry/actions` had its first versioned
+releases, from [v2.0.0][q4-2] to [v2.3.0][q4-3], adding contract upgrades and a guarded path from
+testnet to mainnet. All 31 OpenZeppelin Wasms were published to both networks through it
+([stellar-registry/oz-combined-wasms#7][q4-8]).
 
-**Governance became shared infrastructure.** A new Governance section on rgstry.xyz provides forms to
-propose adding a contract to the root registry (stellar-registry/ui#67), adding a Wasm
-(stellar-registry/ui#71), or creating a subregistry (stellar-registry/ui#81). Meanwhile, the
-workaround we built last quarter to act on Tansu proposals was merged into Tansu itself (merged to
-Tansu `main` 2026-09-02), builds against the real Tansu contract, and is documented in Tansu's
-governance docs, so any ecosystem project can now use it. We deleted our duplicate
-`registry-tansu-manager` and `tansu-stub` (stellar-registry/contracts#55).
+**Accounts can have names.** The registry contract now accepts both classic accounts and smart
+accounts, with consent from the named address. CLI commands, a governance form, and an API shipped
+alongside it, and [registry-v0.9.0][q4-4] brought it to mainnet. A [pre-SEP discussion][q4-5] on name
+resolution is open.
 
-**Secure CI publishing, and a new product.** The Registry contract now auto-publishes its Wasm on
-commits to `main` (stellar-registry/contracts#53). Keeping keys on GitHub safe led us to design and
-ship [Perch](https://github.com/stellar-registry/perch), a composable policy layer for Soroban smart
-accounts.
+**Core workflows got easier.** `register_import!` lets teams test `import_contract!` callers without
+setting up a registry ([stellar-registry/cli#77][q4-9]), and the CLI deploys with Secure Store and
+Ledger keys ([stellar-registry/cli#117][q4-10]).
 
-**Also shipped.** Foundational support for named G-addresses in the registry contract
-(stellar-registry/contracts#37, stellar-registry/contracts#38); full contract version history on
-contract detail pages (stellar-registry/ui#40); a
-[Stellar Registry Full Walk-Through video](https://www.youtube.com/watch?v=xAlWmJOdMSQ) on The Aha
-Company's YouTube channel; and a new logo and consolidated documentation.
+[q4-1]:
+  https://stellar.expert/explorer/public/contract/CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH
+[q4-2]: https://github.com/stellar-registry/actions/releases/tag/v2.0.0
+[q4-3]: https://github.com/stellar-registry/actions/releases/tag/v2.3.0
+[q4-4]: https://github.com/stellar-registry/contracts/releases/tag/registry-v0.9.0
+[q4-5]: https://github.com/orgs/stellar/discussions/2070
+[q4-6]: https://github.com/XOXNO/rs-lending-xlm/pull/216
+[q4-7]: https://github.com/stellar-registry/indexer/pull/55
+[q4-8]: https://github.com/stellar-registry/oz-combined-wasms/pull/7
+[q4-9]: https://github.com/stellar-registry/cli/pull/77
+[q4-10]: https://github.com/stellar-registry/cli/pull/117
 
 <!-- markdownlint-enable MD034 -->
 
@@ -346,7 +329,7 @@ Description from last quarter:
 
 Proof of completion:
 
-- https://scaffoldstellar.org/docs/registry — the Registry Guide is live (overview,
+- https://stellarscaffold.org/docs/registry — the Registry Guide is live (overview,
   verified/unverified registries, name resolution, publish/deploy CLI usage) and linked as "Guide"
   from the rgstry.xyz nav
 - https://github.com/stellar-registry/ui/pull/6 — in-UI usage guides for the import macros, shown on
@@ -832,6 +815,438 @@ Extra details from
   - stellar-registry/indexer#48
   - stellar-registry/indexer#40
 - stellar-registry/cli#35
+
+### 2026 Q4
+
+| Budget allocation | Reserved | Actual  |
+| ----------------- | -------- | ------- |
+| Maintenance       | $12,500  | $15,000 |
+| Other             | $37,500  | $35,000 |
+
+#### ✅ D1: Help Community Projects Use Registry Internally
+
+Description:
+
+> Work intensively with at least two key partners to onboard their projects to Registry, specifically
+> focusing on improvements to their toolchains and processes. This deliverable is about getting
+> partners to use Registry in their own workflows. Along the way, we will discover Registry gotchas,
+> improving the product to accelerate further rollout.
+>
+> Possible partners & projects: XOXNO, Reflector (Orbitlens), Stellar Broker (Orbitlens), Crossmint
+> (Overcat), Rozo (Shawn), LiFi, Soroswap (Palta Labs / Esteblock).
+>
+> Value to ecosystem: more teams are saving time by using Registry and their contracts and Wasms are
+> easier to find & use for the rest of the ecosystem.
+>
+> Issue:
+>
+> - https://github.com/stellar-registry/ui/issues/102
+>
+> Proof:
+>
+> - Merged PRs to integrate Registry into their codebases/workflows
+> - Partner teams' contracts & Wasms exist on Registry and are owned by their teams' accounts
+
+**✅ Complete:**
+
+- XOXNO lending (https://github.com/XOXNO/rs-lending-xlm):
+  - https://github.com/XOXNO/rs-lending-xlm/pull/214, keep contract meta in deploy Wasms
+  - https://github.com/XOXNO/rs-lending-xlm/pull/216, publish released Wasms to Registry as
+    `xoxno/<contract>` (testnet, then mainnet) using stellar-registry/actions
+- https://github.com/pselle/xoxno-integrator-demo, demo integrator contract that calls XOXNO's
+  controller via `import_contract!(env, "xoxno/controller")` and tests it with `register_import!`;
+  deployed on testnet against a dry-run registry
+- Testnet `xoxno` subregistry, requested in https://github.com/stellar-registry/gov/issues/4: Tansu
+  proposal executed November 17
+  ([tx](https://stellar.expert/explorer/testnet/tx/57074fb5a6ef490a4329cae446628c480c95d1e1cc59b7ea5886d17c69af6d44)),
+  deploying `xoxno` with XOXNO's account as admin, manager, and owner in the root registry
+- Mainnet `xoxno` subregistry deployed and registered December 2
+  ([tx](https://stellar.expert/explorer/public/tx/695d458ec047803c7d0aff844c39205016b6b0334eaff4fd47ff414aa1522eb5)),
+  with the same XOXNO account as admin, manager, and owner; closes
+  https://github.com/stellar-registry/gov/issues/4
+- XOXNO's publish workflow, kept current with stellar-registry/actions releases:
+  - https://github.com/XOXNO/rs-lending-xlm/pull/256, publish to Registry in its own workflow
+  - https://github.com/XOXNO/rs-lending-xlm/pull/284, bump to actions v2.1.1
+  - https://github.com/XOXNO/rs-lending-xlm/pull/295, bump to actions v2.1.2
+- XOXNO's v2.1.0 Wasms published on testnet as `xoxno/<contract>`, and 5 of 9 on mainnet
+  (`aggregator`, `pool`, `position_nft`, `price_aggregator`, `xoxno-oracle-adapter`); the rest follow
+  on XOXNO's next publish run
+- Palta Labs (Soroswap, DeFindex): `soroswap` and `defindex` subregistries handed over on testnet and
+  mainnet December 17. Palta is admin and manager of all four, owns every entry in them, and owns
+  both names in each root registry
+- Tracking issue https://github.com/stellar-registry/ui/issues/102 closed December 17 with both
+  partners onboarded
+
+#### ✅ D2: Help Community Projects Show Registry Info
+
+Description:
+
+> Starting with Stellar.Expert, we'll help community partners display Registry info, turning opaque
+> hashes and IDs into human-friendly names.
+>
+> Value to ecosystem: in the systems that people are already relying on, contracts and Wasms are
+> identified by human-friendly names and versions, rather than opaque hashes and IDs.
+>
+> Issues:
+>
+> - stellar-registry/indexer#50
+>
+> Proof:
+>
+> - Linked issue closed with implementing PR
+> - Registry info displays on Stellar.Expert when available
+
+**✅ Complete:**
+
+Tracking issue https://github.com/stellar-registry/indexer/issues/50 closed December 15.
+Stellar.Expert is closed source, so the Registry side of the work is linked here: the indexer APIs
+Stellar.Expert consumes.
+
+- https://github.com/stellar-registry/indexer/pull/52, API keys that let trusted consumers
+  (Stellar.Expert first) bypass the `/v1` rate limit
+- https://github.com/stellar-registry/indexer/pull/55, `/v1/changes` feed for bulk sync
+- Stellar.Expert contract pages now show the contract's Registry name in the summary and page title,
+  e.g.
+  [`soroswap/router`](https://stellar.expert/explorer/public/contract/CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH)
+  and
+  [`root/oz`](https://stellar.expert/explorer/public/contract/CA4RR2L5P76IXTIHWNWBJYP2HDAD2NWURI67KTWVBMLSRXG6LQI22ZVR)
+- Wasm names and versions are not shown on Stellar.Expert. The APIs above provide them, but
+  Stellar.Expert draws Wasm data from several sources and has not set a timeline for showing them
+
+#### ✅ D3: Developer outreach & education
+
+Description:
+
+> We will continue to present and teach about Registry at Stellar community events and support other
+> teams who do the same.
+>
+> Value to ecosystem: help people learn about and onboard to Registry.
+>
+> Issues:
+>
+> - stellar-registry/cli#34
+> - stellar-registry/ui#103
+> - stellar-registry/ui#104
+>
+> Proof: links to recorded videos or event links
+
+**✅ Complete:**
+
+- https://github.com/stellar-registry/ui/issues/103, presented Registry at HackMeridian:
+  [recording](https://www.youtube.com/live/avVZbiI2Cig?t=15819) (@pselle)
+- https://github.com/stellar-registry/cli/issues/34, presented Registry at the November 12 Stellar
+  Developers Meeting (the weekly community call):
+  [meeting notes](https://developers.stellar.org/meetings/2026/11/12),
+  [recording](https://www.youtube.com/watch?v=zTZtF1jL2H0) (@chadoh, @pselle)
+- https://github.com/stellar-registry/ui/issues/104, monthly Office Hours:
+  [November 17](https://luma.com/kzhl15rc) and [December](https://luma.com/fc8gg0ou); future sessions
+  on [The Aha Company's Luma](https://luma.com/calendar/cal-Twp1yF7MtWoAjrc)
+
+#### ✅ D4: Smart account support in the `account` namespace
+
+Description:
+
+> The `account` namespace shipped in Q3 only accepts classic G-addresses: `register_account` rejects
+> contract addresses with `NotAccountAddress`. Smart wallets such as
+> [Nido](https://github.com/nidohq) (passkey-based) are contract accounts (C-addresses), so their
+> users can't get a name today.
+>
+> Issues:
+>
+> - stellar-registry/contracts#60
+> - nidohq/nido#238
+>
+> Value to ecosystem: one naming system for every kind of Stellar account, so passkey and other
+> smart-wallet users get the same human-readable names as classic accounts.
+>
+> Proof: registry contract released with smart-account support; at least one Nido wallet registered
+> under a name and resolvable on rgstry.xyz and from the CLI.
+
+**✅ Complete:**
+
+- https://github.com/stellar-registry/contracts/issues/60, closed by
+  https://github.com/stellar-registry/contracts/pull/63: smart-account C-addresses accepted in
+  `register_account` and the account lifecycle functions, kept distinct from the `contract` namespace
+- Released in
+  [registry-v0.7.0](https://github.com/stellar-registry/contracts/releases/tag/registry-v0.7.0)
+
+- https://github.com/nidohq/nido/issues/238, register Nido wallets under a name: our contribution is
+  ready for review and the issue stays open with the Nido team, who plan to follow up in early Q1
+  2027
+  - https://github.com/nidohq/nido/issues/461, proposal
+  - https://github.com/nidohq/nido/pull/450, request a Nido's name in Registry from the wallet
+  - https://github.com/nidohq/nido/pull/454, contract policy that approves `nido/` registrations
+    matching a Nido name
+- Proven on testnet on December 17 with a passkey Nido wallet running a local build of
+  nidohq/nido#450: the wallet
+  [preauthorized its name](https://stellar.expert/explorer/testnet/tx/137273098ea7069e7cd518bd6a25aa80347942f9ea88c55209a61056cf9aaa77),
+  the `nido/` manager
+  [registered it](https://stellar.expert/explorer/testnet/tx/100dfa353e4fd1953db674c178c7e4584fe3b6bd1d6eebcd90338f4e7acd7ebc),
+  and `stellar registry account fetch-id nido/ahamxry7mnd --network testnet` and the
+  [rgstry.xyz API](https://testnet.rgstry.xyz/api/v1/accounts) both resolve it
+
+#### ⏳ D5: Named G-addresses, from contract to ecosystem (follow-on from Q3 D8)
+
+Description:
+
+> Q3 shipped named G-address support in the registry contract (stellar-registry/contracts#37,
+> stellar-registry/contracts#38). Make it usable and adopted.
+>
+> This follows D4 intentionally: either style of named account (whether backed by a G-address or a
+> smart account C-address) must be supported in all situations.
+>
+> Issues:
+>
+> - stellar-registry/ui#105
+> - stellar-registry/ui#106
+> - stellar-registry/cli#76
+> - stellar-scaffold/cli#613
+> - stellar-registry/ui#107
+> - stellar-registry/indexer#51
+> - stellar-registry/contracts#61
+>
+> Value to ecosystem: human-readable names for accounts, not only contracts & Wasms; reduce
+> copy-paste mistakes and make on-chain activity legible.
+>
+> Proof: names shown on rgstry.xyz and resolvable from the CLI; docs published and announced; named
+> addresses registered by at least one team other than Aha; SEP draft or discussion linked.
+
+**✅ Complete:**
+
+- https://github.com/stellar-registry/contracts/pull/68, named-address consent required for account
+  names, released in
+  [registry-v0.8.0](https://github.com/stellar-registry/contracts/releases/tag/registry-v0.8.0)
+- https://github.com/stellar-registry/cli/issues/76, closed by
+  https://github.com/stellar-registry/cli/pull/84: `stellar registry account` commands to register,
+  resolve, and manage named G- and C-accounts, released in
+  [stellar-registry-cli v0.2.0](https://github.com/stellar-registry/cli/releases/tag/stellar-registry-cli-v0.2.0)
+- https://github.com/stellar-scaffold/cli/issues/613, closed by
+  https://github.com/stellar-scaffold/cli/pull/641: account names added to the Registry guide
+- https://github.com/stellar-registry/indexer/pull/56, index named accounts and pending
+  preauthorizations, with `/v1/accounts` endpoints including lookup by address; pipeline applied on
+  testnet and verified with account events on `unverified`
+- https://github.com/stellar-registry/indexer/pull/60, `author_name` and `deployer_name` on Wasm,
+  contract and `/v1/changes` responses (for https://github.com/stellar-registry/ui/issues/105); live
+  on testnet
+- https://github.com/stellar-registry/contracts/issues/76, closed by
+  https://github.com/stellar-registry/contracts/pull/80: cap account preauthorization lifetime at ~7
+  days
+- https://github.com/stellar-registry/contracts/issues/77, closed by
+  https://github.com/stellar-registry/contracts/pull/85: document that the owner, not the named
+  address, controls an account name after registration
+- https://github.com/stellar-registry/indexer/issues/59, closed by
+  https://github.com/stellar-registry/indexer/pull/63: API endpoint for pending preauthorizations
+- [registry-v0.9.0](https://github.com/stellar-registry/contracts/releases/tag/registry-v0.9.0)
+  released December 1 (https://github.com/stellar-registry/contracts/pull/74). On mainnet the root,
+  `unverified`, `oz`, and every subregistry Aha administers upgraded from v0.6.3 to v0.9.0, bringing
+  named accounts to mainnet; on testnet the root, `unverified`, and `oz` are on v0.9.0, the root
+  through a Tansu proposal
+- Indexer `/v1/accounts` API live on mainnet
+- https://github.com/stellar-registry/ui/issues/106, closed by
+  https://github.com/stellar-registry/ui/pull/123: governance form to request a named account in the
+  root registry (merged December 11)
+- https://github.com/stellar-registry/ui/issues/105, addressed by
+  https://github.com/stellar-registry/ui/pull/120: account names shown for Wasm authors and contract
+  deployers (merged December 14)
+- https://github.com/stellar-registry/contracts/issues/61, closed with a
+  [pre-SEP discussion](https://github.com/orgs/stellar/discussions/2070) on on-chain name resolution
+  for Stellar addresses
+- Account names
+  [announced in the Stellar Developers Discord](https://discord.com/channels/897514728459468821/966788672164855829/1583194923354554490)
+  on December 17 (@pselle):
+  ![Discord post announcing account names in Stellar Registry](stellar-registry-2026q4-account-names-announcement.png)
+
+**⚠️ Pending:**
+
+- https://github.com/stellar-registry/ui/issues/107, partner teams register names for their accounts:
+  not started; no account names registered on mainnet yet
+- https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert: not shown
+  yet. Our APIs provide them, and Stellar.Expert has not set a timeline for showing them
+
+#### ✅ D6: Simplify `import_contract!` testing
+
+Description:
+
+> `import_contract!` works well on testnet and mainnet, but local development and unit tests need a
+> registry with the depended-on contracts already registered, which each team has to set up
+> themselves. Build the workaround from stellar-registry/cli#64 into the library
+>
+> Issue:
+>
+> - stellar-registry/cli#65
+>
+> Value to ecosystem: teams adopting `import_contract!` get a working dev and test setup without
+> retracing our steps.
+>
+> Proof: linked issue address with a PR using a newly-cut release of `stellar-registry` crate
+
+**✅ Complete:**
+
+Tracking issue https://github.com/stellar-registry/cli/issues/65 closed November 11 once its
+component PRs merged.
+
+- https://github.com/stellar-registry/cli/pull/77, `register_import!` for testing `import_contract!`
+  callers
+- https://github.com/stellar-registry/cli/pull/82, Stellar Asset Contract support in
+  `register_import!`
+- Both released in
+  [stellar-registry v0.1.4](https://github.com/stellar-registry/cli/releases/tag/stellar-registry-v0.1.4)
+  and
+  [stellar-registry-cli v0.3.1](https://github.com/stellar-registry/cli/releases/tag/stellar-registry-cli-v0.3.1)
+- https://github.com/stellar-registry/cli/pull/113, suggest Stellar Scaffold when a local registry
+  lookup fails, released in
+  [stellar-registry-cli v0.3.2](https://github.com/stellar-registry/cli/releases/tag/stellar-registry-cli-v0.3.2)
+- https://github.com/stellar-scaffold/ui/pull/290, Scaffold's `guess-the-number` template contract
+  adopts `register_import!` from stellar-registry v0.1.4, replacing its `#[cfg(test)]` stand-in XLM
+  asset (merged November 17)
+
+#### ✅ D7: Contract Details UI Revamp
+
+Description:
+
+> The amount of information shown on Contract Details pages has grown, and it's starting to feel
+> cluttered. Let's clean it up and prioritize what's important.
+>
+> Issue:
+>
+> - stellar-registry/ui#94
+
+**✅ Complete:**
+
+Tracking issue https://github.com/stellar-registry/ui/issues/94 closed December 15 once its component
+PRs merged.
+
+- https://github.com/stellar-registry/ui/pull/132, contract version history moved to its own page
+  (https://github.com/stellar-registry/ui/issues/63)
+- https://github.com/stellar-registry/ui/pull/133, Contract Explorer moved to its own page
+  (https://github.com/stellar-registry/ui/issues/101)
+- https://github.com/stellar-registry/ui/pull/135, compact contract page header, with less space
+  taken by metadata (https://github.com/stellar-registry/ui/issues/96)
+
+#### ✅ D8: Fix core `deploy` workflow when using Secure Store
+
+Description:
+
+> When following security best practices, keeping secret keys and seed phrases off the file system
+> and instead using macOS Secure Store or a hardware wallet like Ledger, the Registry CLI falls
+> victim to an upstream Stellar CLI bug.
+>
+> Issue:
+>
+> - stellar-registry/cli#14
+>
+> Value to ecosystem: No longer force users into clumsy and potentially insecure workarounds for core
+> Registry CLI workflows.
+>
+> Proof: Issues and PRs _created_ in https://github.com/stellar/stellar-cli, and communications sent
+> to Stellar CLI via our shared Slack channel to attempt to secure a review of these issues & PRs.
+
+**✅ Complete:**
+
+- https://github.com/stellar-registry/cli/issues/14, closed by
+  https://github.com/stellar-registry/cli/pull/117: Secure Store and Ledger keys work in `deploy`,
+  checked against mainnet with a Secure Store key (merged December 2), released in
+  [stellar-registry-cli v0.3.2](https://github.com/stellar-registry/cli/releases/tag/stellar-registry-cli-v0.3.2).
+  The fix landed in the Registry CLI itself, so no upstream Stellar CLI issues or PRs were needed
+- The same PR closes https://github.com/stellar-registry/cli/issues/118, `deploy` failing when a
+  constructor requires auth from an address other than the source account
+
+#### ✅ D9: `stellar-registry/actions` maturation & adoption
+
+Description:
+
+> Q3's D11 saw us add automatic Wasm publishing to Registry via GitHub Workflow, added to Registry's
+> own Wasm in stellar-registry/contracts#53. In Q4 we add contract upgrades to the core actions
+> workflow, add more discerning Mainnet publish pathway, and adopt these workflows in all
+> Aha-maintained projects. Along the way, we turn any rough edges or tooling/documentation gaps into
+> new issues or PRs.
+>
+> Issues:
+>
+> - stellar-registry/actions#16
+> - stellar-registry/actions#17
+> - stellar-scaffold/ui#280
+> - stellar-registry/oz-combined-wasms#4
+> - Consulting-Manao/tansu#255
+> - nidohq/nido#239
+> - stellar-registry/perch#113
+> - Moonlight-Protocol/soroban-core#51
+>
+> Value to ecosystem: maturation of `stellar-registry/actions` ahead of Q1 rollout to partner teams
+> and broader ecosystem; simplified & automatic best-practices publishing of Wasms with associated
+> contract upgrades for all projects that adopt the workflow.
+>
+> Proof:
+>
+> - Issues closed with implementing PRs
+> - Successful workflow runs on linked Aha repos
+
+**✅ Complete:**
+
+- [actions v2.0.0](https://github.com/stellar-registry/actions/releases/tag/v2.0.0): first semver
+  releases
+  - https://github.com/stellar-registry/actions/pull/18, pin contract-release toolchain; optional
+    environment for `registry-publish`
+  - https://github.com/stellar-registry/actions/pull/20, refresh `Cargo.lock` after version bumps
+  - https://github.com/stellar-registry/actions/pull/22, bump default rustc, scaffold, and
+    stellar-cli
+  - https://github.com/stellar-registry/actions/pull/23, deploy even when the publish was already
+    done
+- [actions v2.1.0](https://github.com/stellar-registry/actions/releases/tag/v2.1.0):
+  https://github.com/stellar-registry/actions/pull/24, `registry-publish-assets` publishes releases
+  from repos with their own release pipeline (unversioned `<package>.wasm` assets, package selection,
+  upload + publish-hash for oversized Wasms)
+- [actions v2.1.1](https://github.com/stellar-registry/actions/releases/tag/v2.1.1):
+  https://github.com/stellar-registry/actions/pull/26, release receipts named per network so testnet
+  and mainnet publishes don't overwrite each other
+- [actions v2.1.2](https://github.com/stellar-registry/actions/releases/tag/v2.1.2):
+  https://github.com/stellar-registry/actions/pull/27, skip a Wasm identical to its latest published
+  version instead of failing; XOXNO pins this release (see D1)
+- [actions v2.2.0](https://github.com/stellar-registry/actions/releases/tag/v2.2.0):
+  https://github.com/stellar-registry/actions/issues/16, closed by
+  https://github.com/stellar-registry/actions/pull/29: reusable `registry-upgrade` workflow upgrades
+  a named contract to a Wasm version already published in the same registry
+- Adopted in Registry's own contracts: https://github.com/stellar-registry/contracts/pull/72
+- Adopted in Perch: https://github.com/stellar-registry/perch/pull/128 uses the release and publish
+  workflows, repinned to actions v2.3.0 by https://github.com/stellar-registry/perch/pull/221 (closes
+  https://github.com/stellar-registry/perch/issues/113). Contract upgrade doesn't apply: Perch's
+  contracts are immutable, and it moves registries by migration
+- Tansu: https://github.com/Consulting-Manao/tansu/issues/255 closed by
+  https://github.com/Consulting-Manao/tansu/pull/269, which registers release Wasms on Registry as a
+  Radicle job (Tansu is moving off GitHub Actions, so it ports the `registry-publish` steps rather
+  than calling the workflow)
+- XOXNO, beyond the planned list: https://github.com/XOXNO/rs-lending-xlm/pull/216 publishes release
+  Wasms with stellar-registry/actions (see D1)
+- Scaffold Stellar's frontend template: https://github.com/stellar-scaffold/ui/issues/280 closed by
+  https://github.com/stellar-scaffold/ui/pull/291, which releases `guess-the-number` with
+  `contract-release`, publishes it with `registry-publish-assets` once the repo opts in, and adds a
+  manual `registry-upgrade` workflow. Projects created from the template inherit both workflows, off
+  until they set their own registry variables, so the template itself doesn't publish. To support it,
+  https://github.com/stellar-registry/actions/pull/31 (in actions v2.3.0) moved the default scaffold
+  to 0.0.34.
+- [actions v2.3.0](https://github.com/stellar-registry/actions/releases/tag/v2.3.0):
+  https://github.com/stellar-registry/actions/issues/17, closed by
+  https://github.com/stellar-registry/actions/pull/30: hand-dispatched mainnet publish that only
+  promotes a Wasm already published on testnet with the same name, version, and hash, plus `dry_run`
+  for `registry-publish` and `registry-upgrade`
+- OpenZeppelin Wasms: https://github.com/stellar-registry/oz-combined-wasms/issues/4 closed by
+  https://github.com/stellar-registry/oz-combined-wasms/pull/7, which releases and publishes all 31
+  Wasms with `registry-publish-assets`. Its first run published v0.8.0 to testnet and mainnet under
+  `oz/`, now authored by a dedicated CI key instead of Aha's account
+- Nido: https://github.com/nidohq/nido/issues/239 closed by https://github.com/nidohq/nido/pull/439,
+  which releases Nido's factory and upgrades it through stellar-registry/actions (merged December 17)
+- Successful workflow runs on Aha repos:
+  - Registry contracts, registry-v0.9.0 built and published on testnet:
+    https://github.com/stellar-registry/contracts/actions/runs/46766125357
+  - Perch, `perch-mldsa-verifier` v0.2.0 built and published:
+    https://github.com/stellar-registry/perch/actions/runs/48364822478
+  - OpenZeppelin Wasms, all 31 v0.8.0 Wasms published on testnet
+    (https://github.com/stellar-registry/oz-combined-wasms/actions/runs/49370420607) and mainnet
+    (https://github.com/stellar-registry/oz-combined-wasms/actions/runs/49378566566)
+- Context, not counted as delivered: Moonlight.
+  https://github.com/Moonlight-Protocol/soroban-core/pull/52 (draft) is our contribution toward
+  https://github.com/Moonlight-Protocol/soroban-core/issues/51, publishing Wasms to a `moonlight/`
+  registry and adding an upgrade workflow. The issue stays open until Moonlight adopts it
 
 <!-- markdownlint-enable MD034 -->
 
