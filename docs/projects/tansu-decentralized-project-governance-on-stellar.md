@@ -88,10 +88,11 @@ The membership of the Stellar community went to mainnet on 20 October as
 Pilots vote on promotions on Tansu, and the round's project takes its voting power from the
 membership contract, which serves the NG scores of a contract we operate.
 
-Version 4 of the Tansu contract went live on mainnet on 15 November. A maintainer can veto a
-proposal, which only rejects it. Ballots are temporary entries, so a proposal takes up to 1,000
-votes. Since then, a proposal can also be executed early once a quorum of maintainers voted, and a
-vote can carry a comment. Both wait for the next release.
+Version 3 of the Tansu contract went live on mainnet on 5 October, with a separate executor for
+proposal outcomes, and version 4 on 15 November. A maintainer can veto a proposal, which only rejects
+it. Ballots are temporary entries, so a proposal takes up to 1,000 votes. Since then, a proposal can
+also be executed early once a quorum of maintainers voted, and a vote can carry a comment. Both wait
+for the next release.
 
 Releases moved to Radicle. A release is built in a pinned container, checked as a Radicle job,
 tagged, published on Radicle with its artifacts and registered on the Stellar Registry. Radicle is
@@ -103,8 +104,9 @@ for a transaction that landed, checks every block it stores, and limits uploads 
 security policy and `security.txt` are published.
 
 Part of the quarter went to work that was not planned: NQG was reworked as NG, a contract of our own
-whose scores operators set, the Public Goods round moved onto it, and we set up a self-hosted Radicle
-CI node with Ansible, shared with other projects through `radicle-ci-cd`.
+whose scores operators set, the Public Goods round moved onto it, Stroopies got its art, its
+operators and encrypted trust lists, and we set up a self-hosted Radicle CI node with Ansible, shared
+with other projects through `radicle-ci-cd`.
 
 I kept taking part in the Drips Waves. Eleven `Stellar Wave` issues were closed this quarter, 58 in
 total.
@@ -223,7 +225,18 @@ Proof of completion:
 
 Proof of completion:
 
-- Mainnet: v4.0.0 uploaded
+- Mainnet v3: v3.0.0 live on 5 October, with the executor, a separate contract that runs the outcome
+  calls, released with it
+  [`09f9ffb`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/09f9ffb794c74182e5a539c04193a886380f4040),
+  [`64ec4f4`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/64ec4f46902260b3d19ec2590771ff1d9d45bced).
+  Finalized
+  [`45a6c22b…`](https://stellar.expert/explorer/public/tx/45a6c22bb7c0733ff2c1e138b5df7442221e559928379e5c907ee440ec2ba87f),
+  data migrated
+  [`1d4e45f4…`](https://stellar.expert/explorer/public/tx/1d4e45f4df7d5d233bf9ed5ffead28d94b8da15f60dd8abd3e1de664f8b7d215)
+  [`58240e5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/58240e5a636f79dfbe28219e301db49a9d437bf9)
+  and the contract unpaused
+  [`a29eb831…`](https://stellar.expert/explorer/public/tx/a29eb83130a2c1dd4002c84e4bb8d54c01636249993ed44dde2b1511b9d9e119).
+- Mainnet v4: v4.0.0 uploaded
   [`a0d73538…`](https://stellar.expert/explorer/public/tx/a0d73538b01977ff3d4b6569394dc4937780a05e3d1abafc1845587388f1bf46),
   proposed
   [`d4a6af54…`](https://stellar.expert/explorer/public/tx/d4a6af54873eb012a5077fde05ab6d969a1d894853db50716965c90d68260f25),
@@ -236,6 +249,9 @@ Proof of completion:
   are now temporary entries that expire 14 days after the execution time, so a vote leaves no rent to
   renew
   [`2652b3d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/2652b3d644dd19a3fdfec1f8974f3dc838521c4c)
+- Scale: a proposal takes up to 1,000 votes, as ballots are temporary entries and seeds are group
+  scalars
+  [`394d1b0`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/394d1b088635489e313efba72491aefdb1ef3ab8).
 - Releases from Radicle: built in a pinned container and checked as a Radicle job before the tag
   [`673eab5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/673eab59027f1a029b3d585fc062a81820c83cf2),
   [`cd7677d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/cd7677d46c87b51ea83277c9cacfcca9101903fe).
@@ -297,6 +313,75 @@ Proof of completion:
 - Stroopies: operators control NG scores, and the roles are now two tiers, Verified and Pilot
   [`12dd84d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/12dd84de5ebc7d51c1de7bb87401252bede62ee8),
   [`9961b4f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/9961b4f9f39c0f6523edde54b4704150d499e22f).
+
+- Stroopies art: the membership became Stroopies. An art contract draws each member's Stroopy, whose
+  look follows the role, and the token carries its traits and events as SEP-50 asks
+  [`f828fb1`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/f828fb1178710f7f722610541efc2cadd3e426c9),
+  [`0d79068`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/0d790688090ac24c45a16c912e4e5835788df7ca),
+  [`f2a05a4`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/f2a05a46f273a631c3b9d6116a4877df2d5bef36);
+  the app and the legal pages carry the name, served at [stroopies.org](https://stroopies.org)
+  [`86c70a3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/86c70a3d64801fd5faf5a9c3cc07f3efc5372231),
+  [`42d3bc3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/42d3bc30fbe0fa1c09ffc155e46fa190a65f4285).
+- Stroopies operators: the admin manages operators, who edit the promotion settings and apply the
+  result of each vote, in two panels, `/admin` and `/operator`
+  [`57edb2f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/57edb2f17d56654ffbe93d8ae3302664c88fe20d),
+  [`89e5d97`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/89e5d97f5bc63181700d72bedae98b61fa316711),
+  [`7540a3f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/7540a3f776ef3df916edb40c4d335e1908bef659).
+- Trust lists: a member keeps an encrypted list of the members they trust, which feeds the trust
+  graph of NG
+  [`2ccbca5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/2ccbca56bb68ffe2f48c042d3eee29da6437461b),
+  [`3299afe`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/3299afea5a585ddb10069567406b1a58a94182e3).
+- Stroopies worker and security: clients limited by IP and relayed smart accounts counted, one claim
+  per provider so that a Pilot's claim cannot lend its role to another Discord account
+  [`7c40962`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/7c409623448b420a1b3bf62715c150b5086edd05),
+  [`cbd6630`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/cbd6630d7060b53604dffd12d85debd2a62e3c99).
+  The audit runs ended with the fixes deployed and both contracts upgraded on mainnet
+  [`9472339`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/94723393776aa2c623b66bdbeb20028fd7bd9de9),
+  [`6f0ad69`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/6f0ad69f13b6b6b7381719f70330ac0df797b01b).
+- Stroopies reliability: transient failures retried with backoff and RPC failover, a send of unknown
+  outcome settled by asking the ledger for its hash
+  [`9ffac06`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/9ffac067aa6238b356398b7fa3fd4f7441e680b1),
+  [`8aad8f1`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/8aad8f147d2cbd89c45f7a89791ac0006c14b93e),
+  contracts that ask for 4 KiB and 128 KiB of stack, not 1 MiB
+  [`83adf9c`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/83adf9c33141b494f21522d13c46ce2c09062fb7),
+  and the contract extends the TTL of its own instance and code with each change
+  [`cb44460`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/cb44460e811df0d2767f0e48b121d3974daa355c),
+  [`33c92b4`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/33c92b47d4840d47cb5d2d9d5e352f3908da9996).
+- Stroopies dependencies: Soroban SDK 30, Stellar SDK 17 and Stellar Wallets Kit 2.8
+  [`c061592`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/c061592521ca5f1189e64976c03a8c6ffed08e3a),
+  [`5b9c245`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/5b9c24596eb2341a614ac4fa6d8171e05616eecf),
+  [`8f05155`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/8f051550f5f728adfea3382ac3e1c16b56c9ac22).
+- Tansu dApp reads and writes: proposals and project pages read from the ledger
+  [`5c474a7`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/5c474a7dc8cb365b7fcfa66f81fbc0e1858f166b),
+  [`ec2de64`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/ec2de643a7b1a62654781438e9e6a8fe9aa78dd1),
+  IPFS reads paced and retried
+  [`f6d3b55`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/f6d3b55e314edf22dc9621ed6ec7ba7a79f24a4a),
+  a write that landed keeps its files until they upload
+  [`2632767`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/263276738e23731b97d97d089f127adf7b3c774f),
+  and activity lists refreshed after a write
+  [`188efb2`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/188efb23872c693e6a46f4a02b1aa14503035b7d).
+  Maintainers follow anonymous votes while they run
+  [`2545534`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/254553477ae637744ead51ebe391d462016c3d0c);
+  donors pick the maintainer who receives a donation
+  [`8610365`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/8610365f9ab20047294f43dd313e2a9e03070a0d);
+  a member removes a project from its own record
+  [`302933a`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/302933aa723f49622226df9743b6f1a66e3414e2);
+  user Markdown drops raw HTML
+  [`140d9e9`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/140d9e998e5db021b5424ad9111ea38a77f2e984);
+  a new version is offered without a service worker
+  [`9a77e75`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/9a77e7584cf875fe80e37a0b82c246ac921de8eb).
+- Tooling: the dApp's journeys run on a local network with this branch's contracts
+  [`074efc4`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/074efc46cd44383c7dbe6e82207ea3fe77a216ec),
+  Dependabot is replaced by a dependency update flow on Radicle
+  [`27269b0`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/27269b0b1fded5b4cba5a5fd8654f52182f1eca3),
+  the GitHub workflows are gone
+  [`93bfd00`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/93bfd0097f52e59fac0381d3f5cb2613a0435011),
+  the pre-push hook is one call to the Stellar CLI
+  [`f9896df`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/f9896df17af9bf560012a4f51c0bcd5575736381),
+  the release scripts are a toolkit shared through `radicle-ci-cd`
+  [`8f52bed`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD/commits/8f52bed7ce47bc0cd5ca0d8eada7c09140f92fb1),
+  and the runbook records each mainnet admin action
+  [`68df9ba`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/68df9ba6dfbe16506959ecafb0a47f84725bd7f1).
 
 ### 2026 Q3
 
