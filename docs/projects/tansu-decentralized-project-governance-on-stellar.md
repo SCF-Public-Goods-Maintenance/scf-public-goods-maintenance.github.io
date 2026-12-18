@@ -644,8 +644,8 @@ rounds that a script tallies and executes and promotions that go through. The ma
 2. **Membership:** most of the quarter's work goes to Stroopies, the membership of the Stellar
    community. A member becomes a Pilot by a promotion that the Pilots vote on Tansu, on mainnet. We
    settle how the NG is handled for the Q2 round, so that the Pilots vote on the Public Goods Award
-   with their weights. SCF's data and Discord follow the path agreed with SDF, and a member's role
-   and weight show in the Tansu dApp.
+   with their weights. We put in place the sync between SCF's member data, the contract and Discord,
+   with the mechanism agreed with SDF, and a member's role and weight show in the Tansu dApp.
 
 3. **Governance:** release on mainnet what is waiting: execution on a maintainer quorum, vote
    comments and the removal of token-weighted votes. Settle how the proposer is kept out of their own
@@ -699,15 +699,15 @@ quarter's work goes.
 - **NG for the Q2 round:** decide and document how the NG is handled, who sets the scores and how
   they are refreshed, and how the weights of the Pilots reach the Q2 round's project, then run it for
   the round;
-- [Conditional on SDF **SCF data and Discord:**] SCF's member data kept in sync with the contract,
-  and changes of a membership pushed to Discord, along the path agreed with SDF;
+- **SCF data and Discord sync:** SCF's member data kept in sync with the contract, and changes of a
+  membership pushed to Discord. The mechanism is agreed with SDF, who we are discussing it with;
 - **Membership in Tansu:** the role and voting weight of a member shown in the Tansu dApp, on their
   member page and on their ballots.
 
 Measure: one promotion to Pilot voted on Tansu on mainnet and applied; the way the NG is handled for
 the Q2 round documented, and the Pilots of that round holding their NG on mainnet and read by the Q2
-round's project; a member's role and weight shown in the Tansu dApp; conditional on SDF, SCF's data
-in sync with the contract and a role change reflected on Discord, documented.
+round's project; a member's role and weight shown in the Tansu dApp; SCF's data in sync with the
+contract on mainnet and a role change reflected on Discord, with the mechanism documented.
 
 ### D3: Governance features
 
