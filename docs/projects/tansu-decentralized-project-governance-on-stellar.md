@@ -701,7 +701,7 @@ Discord, documented.
   comments and without token-weighted votes;
 - **Batch voting:** a round of 100 proposals voted in as few transactions as the network limits
   allow: a router contract, the voters of a proposal stored one entry per voter and one encrypted
-  payload per anonymous vote. The findings of Q4 estimate 3 to 10 transactions at 200 voters per
+  payload per anonymous vote. The findings of Q4 measure 3 to 10 transactions at 200 voters per
   proposal. A ballot of the whole round in one transaction needs a new storage layout and a validity
   proof, and is not part of this quarter
   [5e66d44](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/5e66d444403b940e78213acf9dbecb789dde49de);
