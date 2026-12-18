@@ -137,7 +137,9 @@ Proof of completion:
   of 20 per proposal. Mainnet transactions: the project registered on 19 October
   [`a6590ea9…`](https://stellar.expert/explorer/public/tx/a6590ea9edc8fafb8c1233015a2523617df152c2532d42f4d3f39fabdc87189d),
   the first proposal created
-  [`c2d59a80…`](https://stellar.expert/explorer/public/tx/c2d59a8037abffbae01d00abb2c78449e395eb24291cf96ce81e41af442a0c18)
+  [`c2d59a80…`](https://stellar.expert/explorer/public/tx/c2d59a8037abffbae01d00abb2c78449e395eb24291cf96ce81e41af442a0c18),
+  the first vote on it
+  [`00fdd3ca…`](https://stellar.expert/explorer/public/tx/00fdd3ca76183c001663c30f6185662d3579905a7a18d7708b780df6f359f620)
   and an execution on 30 October
   [`96fb24d2…`](https://stellar.expert/explorer/public/tx/96fb24d2c5495c32e6c4dc24d021322156bd46f4e0ccd6bd56952b881bcaea77).
 - Tally: `tools/tally.py` checks the votes of a whole round off chain, independently of the contract
