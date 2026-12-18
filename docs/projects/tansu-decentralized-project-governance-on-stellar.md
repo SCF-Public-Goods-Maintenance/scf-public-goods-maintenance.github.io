@@ -142,10 +142,12 @@ Proof of completion:
   [`dd0f6e3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/dd0f6e31b7033715fcd4b592708baac7561ad0b9),
   [`12dd84d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/12dd84de5ebc7d51c1de7bb87401252bede62ee8),
   [`984cc51`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/984cc51a4998d84b4ab8c8ad8060b2d436486f91).
-  A zkVM prover of the scores was contributed
+  The handover of the NQG from SDF and SCF, and how we operate it, are internal documents that we
+  cannot share. A zkVM prover of the scores was contributed
   [`1137d7f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/1137d7f111ed8d3865d3226a6376d09963e59225).
 - Q1 2027 round: TODO, the mainnet project and its link.
-- Nouns Builder: postponed, their work is not ready
+- Nouns Builder: we keep working with the team in the background, and their work is not ready yet.
+  More to share later
   [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
 
 #### Q4 D2: Stellar membership
@@ -205,7 +207,8 @@ Proof of completion:
   [`e5f5bac`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/e5f5bacda30f986e4458cf70b7c9819e8e7de92f).
 - Vote comments: a vote can carry a comment, shown below the proposal
   [`da60c3f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/da60c3f27c254e909765edd5629df08363757f55).
-- Redesign (stretch): a design system and a UI kit
+- Redesign (stretch): a full redesign of the dApp, on a design system and a UI kit. There is no
+  separate audit report: the redesign was done directly
   [`ef1e928`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/ef1e9282904bb959275be81584b6271b130cc5aa),
   [`9472ce0`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/9472ce08e94a7bad9e7bb12ad698cee1cffaf59f),
   new pages
@@ -228,7 +231,10 @@ Proof of completion:
   [`53b618d1…`](https://stellar.expert/explorer/public/tx/53b618d1fd67b066c57085d5e0a55377c4f1ad74cada036fe0548d59a8bd9a1a)
   and the contract unpaused
   [`1265af79…`](https://stellar.expert/explorer/public/tx/1265af79bda548c5f119c893e0d38debfdb8ddec5a4f892b3abeb0bc835dc5d3).
-  No TTL extension was needed this quarter.
+  The contract does not extend its persistent entries by design: the maintainers extend the code and
+  the instance. Both are live until about March 2027 (read from the ledger on 18 December). Ballots
+  are now temporary entries that expire after the vote, so voting no longer leaves rent behind
+  [`2652b3d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/2652b3d)
 - Releases from Radicle: built in a pinned container and checked as a Radicle job before the tag
   [`673eab5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/673eab59027f1a029b3d585fc062a81820c83cf2),
   [`cd7677d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/cd7677d46c87b51ea83277c9cacfcca9101903fe).
