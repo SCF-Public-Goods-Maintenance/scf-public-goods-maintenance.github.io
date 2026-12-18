@@ -202,9 +202,10 @@ Proof of completion:
   [`301e939`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/301e9392cf9f122b0897f819bd6f7acc6de1c313),
   a Drips Wave contribution
   [ac49183](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ac49183173e1d1c2246a19b5658a0b1bb0b1546a).
-- Batch voting: the findings published on the issue: limits per transaction, a router on today's
-  contract, and what a round of 100 proposals needs
+- Batch voting: findings published on the issue, on the limits per transaction, a router on today's
+  contract and what a round of 100 proposals needs
   [5e66d44](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/5e66d444403b940e78213acf9dbecb789dde49de).
+  They were inconclusive, so no router was built.
 - Delegation: discussed and set aside for now
   [159e843](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/159e843c44e7bbf3619422e43b7f3a861f26544c):
   trusting a delegate does not extend to whom they trust, and the design is not settled.
@@ -275,7 +276,10 @@ Proof of completion:
   [`5c2fd77`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/5c2fd7704d985347a13b3272a98d69d5eace661b).
   Adding the proposer automatically was worked on but not decided: it is a design question more than
   code.
-- Token-weighted votes: TODO, the commit that removes them.
+- Token-weighted votes: removed from the contract and the dApp. A project that wants token weight
+  links a contract that holds the tokens and answers a weight, through `set_nqg_contract`, and the
+  docs, the paper and the Terms say how. It ships with version 5
+  [`3322939`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/3322939ba594da03a08d78ee364c15ebd3fa5702).
 - Security: pre-audit of v4
   [`d29c688`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d29c688b268add0a9f5772af3ea36e25965b7985);
   upload worker hardened
@@ -328,6 +332,11 @@ Proof of completion:
   the app and the legal pages carry the name, served at [stroopies.org](https://stroopies.org)
   [`86c70a3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/86c70a3d64801fd5faf5a9c3cc07f3efc5372231),
   [`42d3bc3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/42d3bc30fbe0fa1c09ffc155e46fa190a65f4285).
+- SEP-50: the standard for non-fungible tokens that Stroopies implements, which we co-author, moved
+  to v0.2.0 on 17 December, drawn from running it on mainnet: `u32` token ids recommended,
+  `token_uri` documented with a `metadata` event, and events named after the operation they announce
+  ([#2042](https://github.com/stellar/stellar-protocol/pull/2042)). We asked for its Final Comment
+  Period ([#2085](https://github.com/stellar/stellar-protocol/pull/2085)).
 - Stroopies operators: the admin manages operators, who edit the promotion settings and apply the
   result of each vote, in two panels, `/admin` and `/operator`
   [`57edb2f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/57edb2f17d56654ffbe93d8ae3302664c88fe20d),
