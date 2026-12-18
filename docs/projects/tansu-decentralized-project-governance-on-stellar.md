@@ -654,6 +654,9 @@ rounds that a script tallies and executes and promotions that go through. The ma
    prepare the anonymous votes for post-quantum keys and keep the Audit Bank submission ready for
    when SDF opens it.
 
+5. **SCF program changes:** a share of the quarter is held for ad hoc features that support the
+   changes to the SCF program, scoped with SDF.
+
 **Conditional:** If
 [Nouns Builder on Stellar](https://communityfund.stellar.org/dashboard/submissions/recinNIkq2DGjZ8Hq)
 is ready, coordinate on NG/Tansu per their [roadmap](https://hackmd.io/@dan13ram/r123BqdJMl).
