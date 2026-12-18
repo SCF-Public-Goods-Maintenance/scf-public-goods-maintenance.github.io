@@ -635,9 +635,9 @@ Proof of completion:
 
 <!-- markdownlint-disable MD034 -->
 
-Q4 put the PG Award and the membership on mainnet. Q1's objective is to run them as a routine: rounds
-that a script tallies and executes, promotions that go through, and a contract that holds a round of
-100 proposals. The main goals are:
+Q4 brings the PG Award and the membership to mainnet. Q1's objective is to run them as a routine:
+rounds that a script tallies and executes, promotions that go through, and a contract that takes the
+votes of a round of 100 proposals in a handful of transactions. The main goals are:
 
 1. **PG Award:** run the Q1 round on mainnet and set up the Q2 round. We operate NG, which gives the
    Pilots their voting weights, and the round is tallied and executed with our script.
@@ -700,8 +700,11 @@ Discord, documented.
 
 - **Release:** a new version of the contract on mainnet, with execution on a maintainer quorum, vote
   comments and without token-weighted votes;
-- **Batch voting:** a round of 100 proposals voted in a few transactions. The findings of Q4 point to
-  a router contract and the voters of a proposal stored one entry per voter
+- **Batch voting:** a round of 100 proposals voted in as few transactions as the network limits
+  allow: a router contract, the voters of a proposal stored one entry per voter and one encrypted
+  payload per anonymous vote. The findings of Q4 estimate 3 to 10 transactions at 200 voters per
+  proposal. A ballot of the whole round in one transaction needs a new storage layout and a validity
+  proof, and is not part of this quarter
   [5e66d44](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/5e66d444403b940e78213acf9dbecb789dde49de);
 - **Conflicts of interest:** decide how the proposer of a proposal is kept out of its vote, and
   implement it;
@@ -712,8 +715,9 @@ Discord, documented.
   [45ea0c7](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/45ea0c7f9a28b24cfb672084f79029ac741c8b7f).
 
 Measure: the release live on mainnet, with its upgrade transactions linked; batch voting usable on
-testnet from the dApp, with a round of 100 proposals measured; the decision on proposer conflicts
-documented and live on testnet; the three dApp issues closed.
+testnet from the dApp, with a round of 100 proposals and 200 voters per proposal measured and voted
+in at most 10 transactions; the decision on proposer conflicts documented and live on testnet; the
+three dApp issues closed.
 
 ### D4: Maintenance, Security and Operations
 
