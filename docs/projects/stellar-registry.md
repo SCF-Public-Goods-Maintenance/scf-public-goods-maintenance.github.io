@@ -107,12 +107,9 @@ individuals, in order of involvement:
 
 - **Pam Selle** — @pselle • [LinkedIn](https://www.linkedin.com/in/pamelaselle/) • Registry Lead
 - **Willem Wyndham** — @willemneal • [LinkedIn](https://www.linkedin.com/in/willem-wyndham/) • PR
-  review; co-architect; key research (such as on continued `stellar-registry/actions` maturation
-  (D9), Secure Store upstream contributions (D8), and named accounts for both G- and C-addresses
-  (D5))
+  review; co-architect; the registry contract's release pipeline
 - **Chad Ostrowski** — @chadoh • [LinkedIn](https://www.linkedin.com/in/chadoh/) • PR review;
   co-architect; dev outreach & education (D3)
-- **Zach Fedor** — @zachfedor • [LinkedIn](https://www.linkedin.com/in/zachfedor/) • UI Lead
 
 <!-- markdownlint-enable MD034 -->
 
@@ -123,30 +120,38 @@ individuals, in order of involvement:
 In Q4 2026 Registry moved from a tool we ran to one other teams publish through and read from.
 
 **Partner teams now run their own registries.** XOXNO publishes its lending Wasms to its own `xoxno`
-subregistry from CI, on testnet and mainnet (https://github.com/XOXNO/rs-lending-xlm/pull/216). Palta
-Labs is admin and manager of the `soroswap` and `defindex` subregistries on both networks.
+subregistry from CI, on testnet and mainnet ([XOXNO/rs-lending-xlm#216][q4-6]). Palta Labs is admin
+and manager of the `soroswap` and `defindex` subregistries on both networks.
 
 **Registry names appear outside Registry.** Stellar.Expert contract pages show a contract's Registry
-name in the summary and page title, e.g.
-[`soroswap/router`](https://stellar.expert/explorer/public/contract/CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH),
-using a bulk-sync API we built for it (https://github.com/stellar-registry/indexer/pull/55).
+name in the summary and page title, e.g. [`soroswap/router`][q4-1], using a bulk-sync API we built
+for it ([stellar-registry/indexer#55][q4-7]).
 
 **Publishing became a reusable workflow.** `stellar-registry/actions` had its first versioned
-releases, from [v2.0.0](https://github.com/stellar-registry/actions/releases/tag/v2.0.0) to
-[v2.3.0](https://github.com/stellar-registry/actions/releases/tag/v2.3.0), adding contract upgrades
-and a guarded path from testnet to mainnet. All 31 OpenZeppelin Wasms were published to both networks
-through it (https://github.com/stellar-registry/oz-combined-wasms/pull/7).
+releases, from [v2.0.0][q4-2] to [v2.3.0][q4-3], adding contract upgrades and a guarded path from
+testnet to mainnet. All 31 OpenZeppelin Wasms were published to both networks through it
+([stellar-registry/oz-combined-wasms#7][q4-8]).
 
 **Accounts can have names.** The registry contract now accepts both classic accounts and smart
 accounts, with consent from the named address. CLI commands, a governance form, and an API shipped
-alongside it, and
-[registry-v0.9.0](https://github.com/stellar-registry/contracts/releases/tag/registry-v0.9.0) brought
-it to mainnet. A [pre-SEP discussion](https://github.com/orgs/stellar/discussions/2070) on name
+alongside it, and [registry-v0.9.0][q4-4] brought it to mainnet. A [pre-SEP discussion][q4-5] on name
 resolution is open.
 
 **Core workflows got easier.** `register_import!` lets teams test `import_contract!` callers without
-setting up a registry (https://github.com/stellar-registry/cli/pull/77), and the CLI deploys with
-Secure Store and Ledger keys (https://github.com/stellar-registry/cli/pull/117).
+setting up a registry ([stellar-registry/cli#77][q4-9]), and the CLI deploys with Secure Store and
+Ledger keys ([stellar-registry/cli#117][q4-10]).
+
+[q4-1]:
+  https://stellar.expert/explorer/public/contract/CAG5LRYQ5JVEUI5TEID72EYOVX44TTUJT5BQR2J6J77FH65PCCFAJDDH
+[q4-2]: https://github.com/stellar-registry/actions/releases/tag/v2.0.0
+[q4-3]: https://github.com/stellar-registry/actions/releases/tag/v2.3.0
+[q4-4]: https://github.com/stellar-registry/contracts/releases/tag/registry-v0.9.0
+[q4-5]: https://github.com/orgs/stellar/discussions/2070
+[q4-6]: https://github.com/XOXNO/rs-lending-xlm/pull/216
+[q4-7]: https://github.com/stellar-registry/indexer/pull/55
+[q4-8]: https://github.com/stellar-registry/oz-combined-wasms/pull/7
+[q4-9]: https://github.com/stellar-registry/cli/pull/77
+[q4-10]: https://github.com/stellar-registry/cli/pull/117
 
 <!-- markdownlint-enable MD034 -->
 
