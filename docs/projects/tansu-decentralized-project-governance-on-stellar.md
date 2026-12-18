@@ -5,7 +5,7 @@ parent: Public Good Projects
 proposal_issue: 105
 proposer: tupui
 category: "Governance Tools"
-budget: "$50,000 in XLM"
+budget: "$30,000 in XLM"
 health_endpoint: https://app.tansu.dev
 ---
 
@@ -26,9 +26,9 @@ projects._
 | **Membership**          | <https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV>     |
 | **First Released**      | October 2025                                                                                       |
 | **Intake**              | <https://github.com/SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io/issues/88> |
-| **Budget Requested**    | $50,000                                                                                            |
+| **Budget Requested**    | $30,000                                                                                            |
 | **Maintenance Reserve** | $20,000                                                                                            |
-| **Other**               | $30,000                                                                                            |
+| **Other**               | $10,000                                                                                            |
 
 ## Project Description
 
@@ -668,7 +668,7 @@ is ready, coordinate on NG/Tansu per their [roadmap](https://hackmd.io/@dan13ram
 The maintenance reserve of $20,000 covers the work that arrives during the quarter: bug and security
 fixes, dependencies, releases, the operation of the contract, of NG and of our CI node on mainnet,
 the service levels we report and user support. The deliverables below that add something new make up
-the **Other** share of $30,000.
+the **Other** share of $10,000.
 
 ### D1: Public Goods Award
 
