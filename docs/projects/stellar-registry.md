@@ -135,7 +135,7 @@ testnet to mainnet. All 31 OpenZeppelin Wasms were published to both networks th
 **Accounts can have names.** The registry contract now accepts both classic accounts and smart
 accounts, with consent from the named address. CLI commands, a governance form, and an API shipped
 alongside it, and [registry-v0.9.0][q4-4] brought it to mainnet. A [pre-SEP discussion][q4-5] on name
-resolution is open.
+resolution is open, and Lightsail Network registered the first mainnet account name from outside Aha.
 
 **Core workflows got easier.** `register_import!` lets teams test `import_contract!` callers without
 setting up a registry ([stellar-registry/cli#77][q4-9]), and the CLI deploys with Secure Store and
@@ -986,7 +986,7 @@ Description:
   and `stellar registry account fetch-id nido/ahamxry7mnd --network testnet` and the
   [rgstry.xyz API](https://testnet.rgstry.xyz/api/v1/accounts) both resolve it
 
-#### ⏳ D5: Named G-addresses, from contract to ecosystem (follow-on from Q3 D8)
+#### ✅ D5: Named G-addresses, from contract to ecosystem (follow-on from Q3 D8)
 
 Description:
 
@@ -1056,13 +1056,15 @@ Description:
   [announced in the Stellar Developers Discord](https://discord.com/channels/897514728459468821/966788672164855829/1583194923354554490)
   on December 17 (@pselle):
   ![Discord post announcing account names in Stellar Registry](stellar-registry-2026q4-account-names-announcement.png)
-
-**⚠️ Pending:**
-
-- https://github.com/stellar-registry/ui/issues/107, partner teams register names for their accounts:
-  not started; no account names registered on mainnet yet
-- https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert: not shown
-  yet. Our APIs provide them, and Stellar.Expert has not set a timeline for showing them
+- https://github.com/stellar-registry/ui/issues/107, first account name registered by a team other
+  than Aha: Lightsail Network requested `lightsail-network` in
+  https://github.com/stellar-registry/gov/issues/6, preauthorized it from their own account, and it
+  was
+  [registered on mainnet](https://stellar.expert/explorer/public/tx/b47bba02b0be70635845a849237134956501a2d594d4cb6d03f507118fd66f61)
+  on December 21. `stellar registry account fetch-id lightsail-network --network mainnet-rpc` and the
+  [rgstry.xyz API](https://rgstry.xyz/api/v1/accounts) both resolve it
+- https://github.com/stellar-registry/indexer/issues/51, account names in Stellar.Expert, moves to
+  Q1. Our APIs provide them, and Stellar.Expert has not set a timeline for showing them
 
 #### ✅ D6: Simplify `import_contract!` testing
 
