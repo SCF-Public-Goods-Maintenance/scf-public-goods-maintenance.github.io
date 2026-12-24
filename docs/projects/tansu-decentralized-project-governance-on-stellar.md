@@ -24,6 +24,7 @@ projects._
 | **Website**             | <https://tansu.dev>                                                                                |
 | **Repository**          | <https://github.com/Consulting-Manao/tansu>                                                        |
 | **Membership**          | <https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV>     |
+| **CI and releases**     | <https://radicle.network/nodes/radicle.consulting-manao.com/rad:z3ED6BrnmzhAEy7tuYggC9u4mZ1PD>     |
 | **First Released**      | October 2025                                                                                       |
 | **Intake**              | <https://github.com/SCF-Public-Goods-Maintenance/scf-public-goods-maintenance.github.io/issues/88> |
 | **Budget Requested**    | $50,000                                                                                            |
