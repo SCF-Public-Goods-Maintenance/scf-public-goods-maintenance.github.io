@@ -6,6 +6,7 @@ proposal_issue: 38
 proposer: orbitlens
 category: "Governance Tools"
 budget: "25,500"
+health_endpoint: "https://api.refractor.space/"
 ---
 
 # RefractorSpace
