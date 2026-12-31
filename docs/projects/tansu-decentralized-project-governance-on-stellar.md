@@ -154,7 +154,7 @@ Proof of completion:
   [`12dd84d`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/12dd84de5ebc7d51c1de7bb87401252bede62ee8),
   [`984cc51`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/984cc51a4998d84b4ab8c8ad8060b2d436486f91).
   The handover of the NQG from SDF and SCF, and how we operate it, are internal documents that we
-  cannot share. A zkVM prover of the scores was contributed
+  cannot share publicly: only SDF can. A zkVM prover of the scores was contributed
   [`1137d7f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/1137d7f111ed8d3865d3226a6376d09963e59225).
 - Q1 2027 round: [`stellarpg2027q1`](https://app.tansu.dev/project/?name=stellarpg2027q1) registered
   on the mainnet contract on 18 December
@@ -183,16 +183,17 @@ Proof of completion:
   [`05b96b7`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/05b96b7c3126414917e5905917cc21b2ee76b8ef).
   A Pilot can explain their vote with a comment
   [`e2b836b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/e2b836b86addc2641c112ee70f581c6190e3b222).
-  Promotion approved on testnet:
-  [Member #3 to Pilot](https://testnet.tansu.dev/proposal/?id=0&name=stellarmembers4). We are
-  rethinking how promotions work, with operators setting NG scores and only two roles, so mainnet
-  waits for that.
+  We completely reworked and rethought promotions, which was more work than planned: operators now
+  set NG scores and there are only two roles. A promotion is approved on testnet,
+  [Member #3 to Pilot](https://testnet.tansu.dev/proposal/?id=0&name=stellarmembers4), and mainnet
+  follows the new model.
 - Neurons: decided on the membership side, which now holds the scores
   [33d6cff](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/33d6cff5b33baf6171b686f51167eeb302407cd4).
 - Security: a further audit run, its fixes deployed and the contracts upgraded on mainnet
   [`47b4047`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/47b40472e179a7c241fe0ff8cb4cb233895fa704).
 - SCF data sync and Discord: held by a legal question. We have a path forward and keep working on it
-  with SDF. The membership is not shown in the Tansu dApp yet.
+  with SDF. In the Tansu dApp, the voting dialog shows a Pilot's voting weight, read from the
+  membership contract; the role is not shown there yet.
 
 #### Q4 D3: Governance features
 
@@ -305,8 +306,8 @@ Proof of completion:
   [`0b8f922`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/0b8f92276e9ba1cccdddd0d67ea721d6c2b652d7);
   security policy and `security.txt`
   [`d814884`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d8148845a1de84af8656709393a4f7b194679044).
-  Audit Bank: not submitted, as we were asked to wait. To prepare it, we ran the audits again with
-  AI-assisted reviews
+  Audit Bank: we were told not to submit yet. The audit preparation continued, with the audits run
+  again with AI-assisted reviews
   [`331f91f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/331f91fe33fb48d9042976c80fd66d8ca66df348),
   [`352c797`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/352c797142fcc34542f4554f6b8843ea290918d9),
   [`47b4047`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/47b40472e179a7c241fe0ff8cb4cb233895fa704).
