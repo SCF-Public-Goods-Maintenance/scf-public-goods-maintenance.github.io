@@ -695,15 +695,16 @@ rounds that a script tallies and executes and promotions that go through. The ma
    vote.
 
 4. **Security and operations:** report our service levels from this quarter on, run our CI node,
-   prepare the anonymous votes for post-quantum keys and keep the Audit Bank submission ready for
-   when SDF opens it.
+   start on crypto agility in Tansu and Stroopies, on the way to post-quantum cryptography, and keep
+   the Audit Bank submission ready for when SDF opens it.
 
 5. **SCF program changes:** a share of the quarter is held for ad hoc features that support the
    changes to the SCF program, scoped with SDF.
 
-**Conditional:** If
+**Exploratory:** we explore a collaboration with
 [Nouns Builder on Stellar](https://communityfund.stellar.org/dashboard/submissions/recinNIkq2DGjZ8Hq)
-is ready, coordinate on NG/Tansu per their [roadmap](https://hackmd.io/@dan13ram/r123BqdJMl).
+([roadmap](https://hackmd.io/@dan13ram/r123BqdJMl)). We are talking with their team and what it will
+be is still open.
 
 <!-- markdownlint-enable MD034 -->
 
@@ -723,9 +724,7 @@ the **Other** share of $25,000, of which $10,000 are held for D5.
   SDF Community, in the project `stellarpg2027q1`, registered and given its voting weights in Q4;
 - **Q2 2027 round:** the project and its voting weights set up on mainnet for the next round;
 - **NG:** we run the contract that gives the Pilots their voting weights, and its operators set the
-  scores;
-- [Conditional **Nouns:**] Nouns Builder NG alignment if their work is ready
-  [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
+  scores.
 
 Measure: Q1 vote executed on Tansu on mainnet, with the link to the round, tallied by the script; the
 mainnet project of the Q2 round created and reading NG; NG scores of the round set by operators, with
@@ -763,19 +762,29 @@ SDK and one demo published in a repository, with the demo running against Stroop
 - **Release:** a new version of the contract on mainnet, with execution on a maintainer quorum, vote
   comments and without token-weighted votes;
 - **Conflicts of interest:** decide how the proposer of a proposal is kept out of its vote, and
-  implement it.
+  implement it;
+- **Nouns DAO (exploratory):** find out with the Nouns Builder team how their DAOs and Tansu or
+  Stroopies can work together. The ideas we start from are a Noun for our members and votes cast with
+  Nouns, in NG or in Tansu
+  [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
 
 Measure: the release live on mainnet, with its upgrade transactions linked; the decision on proposer
-conflicts documented and live on testnet.
+conflicts documented and live on testnet; what was explored with Nouns, and what we propose to do
+next, written on the issue.
 
 ### D4: Maintenance, Security and Operations
 
 - **Service levels:** our SLOs and continuity obligations filed, and reported for the quarter;
 - **CI node:** our self-hosted Radicle CI node, which checks Tansu since Q4, takes on the checks of
   the membership and the releases of both;
-- **Post-quantum:** a design to move the keys of anonymous votes from RSA to ML-KEM, with one payload
-  per ballot as ML-KEM ciphertexts are larger
-  [96167d8](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/96167d87dfc5187f25372a497cbb9ba31108734b);
+- **Post-quantum and crypto agility (exploratory):** the field is still moving, so we commit to a
+  direction and not to a scheme. In Tansu and in Stroopies, what is encrypted today and kept comes
+  first: the RSA keys of anonymous votes and the X25519 keys of trust lists. We list where we rely on
+  cryptography that a quantum computer would break, and design crypto agility: the scheme is named
+  with the data, so that it can be replaced and old data still read. ML-KEM, alone or with a
+  classical scheme, is the first candidate, with one payload per ballot as its ciphertexts are larger
+  [96167d8](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/96167d87dfc5187f25372a497cbb9ba31108734b).
+  No new scheme is promised on mainnet this quarter;
 - **External audit:** the Audit Bank submission, once SDF opens it, prepared by our audit runs;
 - **Mainnet:** operate the contract and extend the TTL of its instance and code, live until about
   March 2027, before they lapse;
@@ -783,8 +792,9 @@ conflicts documented and live on testnet.
 - **Drips Wave:** continue to promote Stellar and the Drips Wave platform.
 
 Measure: SLO report in the Q1 deliverables; the checks of the membership and a release of Tansu and
-of the membership run on our CI node; the post-quantum design published and discussed; the Audit Bank
-submission made if SDF opened it; dependencies up-to-date.
+of the membership run on our CI node; the inventory and the crypto agility design for Tansu and
+Stroopies published and discussed; the Audit Bank submission made if SDF opened it; dependencies
+up-to-date.
 
 ### D5: Ad hoc features for the SCF program
 
