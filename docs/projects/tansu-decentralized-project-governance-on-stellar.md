@@ -233,6 +233,17 @@ Proof of completion:
   with community contributions
   [`da5da0f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/da5da0fca4eb8a4fdee9012163f3d71e82adaa7f),
   [`afb5a35`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/afb5a35f0245457e825c3c740696ec5c71bfa179).
+- Maintainer and project pages: after the redesign, three issues from the first weeks of use were
+  closed. A maintainer's name on Radicle is a label, not an alias
+  [ac17902](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ac179024e83d2419c5d26d13399a97dec4691995),
+  [`86e9438`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/86e9438d54a67918d14680ccab440b2fa9faa8c0);
+  logos and pictures stand on a tile they can be seen on, white or dark for light artwork
+  [ba4e1ed](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/ba4e1edf0f94f28ce3cf977534d0a060535a1dd5),
+  [`0fc2f80`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/0fc2f806691f2aa4278183f3bf1293966fcb0875);
+  the project's settings stand in a card of their own, with the README button styled as a button
+  [45ea0c7](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/45ea0c7f9a28b24cfb672084f79029ac741c8b7f),
+  [`5f17d67`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/5f17d67e779b3a0cdd0c654e50f233b2b121762e).
+  All three came as community patches, one of them finished by us.
 
 #### Q4 D4: Maintenance, Security and Operations
 
@@ -284,7 +295,8 @@ Proof of completion:
   code.
 - Token-weighted votes: removed from the contract and the dApp. A project that wants token weight
   links a contract that holds the tokens and answers a weight, through `set_nqg_contract`, and the
-  docs, the paper and the Terms say how. It ships with version 5
+  docs, the paper and the Terms say how. It ships with version 5, live on testnet; the upgrade of the
+  mainnet contract follows
   [`3322939`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/3322939ba594da03a08d78ee364c15ebd3fa5702).
 - Security: pre-audit of v4
   [`d29c688`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d29c688b268add0a9f5772af3ea36e25965b7985);
@@ -298,12 +310,25 @@ Proof of completion:
   [`331f91f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/331f91fe33fb48d9042976c80fd66d8ca66df348),
   [`352c797`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/352c797142fcc34542f4554f6b8843ea290918d9),
   [`47b4047`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/47b40472e179a7c241fe0ff8cb4cb233895fa704).
+  A December pre-audit of the contracts and the dApp followed, with its fixes: only the build's own
+  scripts run and no wallet opens in a frame
+  [`d0bd9a9`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d0bd9a92389bbbf0a3ed8156fa92cdf720a2e701),
+  the dApp signs a deposit only for the calls that take one
+  [`4558891`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/455889113ed5736ef6deb1858bcb4276afd77900),
+  the upload worker decodes a CAR without an array of its characters
+  [`01127c3`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/01127c3f27ba9908065d1a43f85189a291e355c9),
+  and the round tools leave outcome calls to the dApp
+  [`58b4d2b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/58b4d2b4e2fa3b92d603e2d0b6c5851223976448).
+  The report is
+  [`8c66128`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/8c66128a409a4f22147c61393f46fe05ed4df694).
 - Dependencies: Soroban SDK 30
   [`12cbab5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/12cbab551eead96a42fcd0a66ab49d27b19bbb4c),
   updates in one make target
   [`7dcd359`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/7dcd35956765896a7245846df724a504c6ba3098),
   a CVE fix
-  [`c69616b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/c69616b81076f9c9c00201120a63e2d7fc757cf1).
+  [`c69616b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/c69616b81076f9c9c00201120a63e2d7fc757cf1),
+  patched transitive dependencies
+  [`73e6fea`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/73e6fea598b312a7553de0e211ec656c6914f39f).
 - Drips Wave: 11 `Stellar Wave` issues closed this quarter, 58 in total, for example
   [#257](https://github.com/Consulting-Manao/tansu/issues/257),
   [#259](https://github.com/Consulting-Manao/tansu/issues/259),
@@ -359,6 +384,13 @@ Proof of completion:
   The audit runs ended with the fixes deployed and both contracts upgraded on mainnet
   [`9472339`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/94723393776aa2c623b66bdbeb20028fd7bd9de9),
   [`6f0ad69`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/6f0ad69f13b6b6b7381719f70330ac0df797b01b).
+  The December round fixed the worker, which takes only what the app uploads and accepts sign-ins
+  from stroopies.org only
+  [`07881cb`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/07881cbcfbf7470ad4eaba8d6ed7b578eaa427f8),
+  IPFS text reads and handles
+  [`77b5c13`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/77b5c13d37bcbe8eb29066470b62a1c829c59e4c),
+  and the request of a revoked promotion
+  [`91e9694`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/91e96944b39ea30d897064d8de593ca29df04147).
 - Stroopies reliability: transient failures retried with backoff and RPC failover, a send of unknown
   outcome settled by asking the ledger for its hash
   [`9ffac06`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/9ffac067aa6238b356398b7fa3fd4f7441e680b1),
