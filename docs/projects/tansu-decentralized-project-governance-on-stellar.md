@@ -86,7 +86,7 @@ $453,000 in Q3 and $581,100 in Q4.
 
 The membership of the Stellar community went to mainnet on 20 October as
 [Stroopies](https://stroopies.org): a soulbound membership with verified Discord, GitHub and email.
-Pilots vote on promotions on Tansu, and the round's project takes its voting power from the
+Promotions are voted by the Pilots on Tansu, and the round's project takes its voting power from the
 membership contract, which serves the NG scores of a contract we operate.
 
 Version 3 of the Tansu contract went live on mainnet on 5 October, with a separate executor for
@@ -109,7 +109,7 @@ whose scores operators set, the Public Goods round moved onto it, Stroopies got 
 operators and encrypted trust lists, and we set up a self-hosted Radicle CI node with Ansible, shared
 with other projects through `radicle-ci-cd`.
 
-I kept taking part in the Drips Waves. Eleven `Stellar Wave` issues were closed this quarter, 58 in
+I kept taking part in the Drips Waves. Fifteen `Stellar Wave` issues were closed this quarter, 62 in
 total.
 
 <!-- markdownlint-enable MD034 -->
@@ -329,7 +329,7 @@ Proof of completion:
   [`c69616b`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/c69616b81076f9c9c00201120a63e2d7fc757cf1),
   patched transitive dependencies
   [`73e6fea`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/73e6fea598b312a7553de0e211ec656c6914f39f).
-- Drips Wave: 11 `Stellar Wave` issues closed this quarter, 58 in total, for example
+- Drips Wave: 15 `Stellar Wave` issues closed this quarter, 62 in total, for example
   [#257](https://github.com/Consulting-Manao/tansu/issues/257),
   [#259](https://github.com/Consulting-Manao/tansu/issues/259),
   [#260](https://github.com/Consulting-Manao/tansu/issues/260).
@@ -373,6 +373,10 @@ Proof of completion:
   [`57edb2f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/57edb2f17d56654ffbe93d8ae3302664c88fe20d),
   [`89e5d97`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/89e5d97f5bc63181700d72bedae98b61fa316711),
   [`7540a3f`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/7540a3f776ef3df916edb40c4d335e1908bef659).
+  A request whose vote was revoked is closed, and the maintainer of the Tansu project can revoke a
+  promotion vote
+  [`c1e3317`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/c1e33175cc9a9f2eb632c622370eadcfa7814276),
+  [`3614fdf`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/3614fdffc39606dc955b98c4812edc0547c562b2).
 - Trust lists: a member keeps an encrypted list of the members they trust, which feeds the trust
   graph of NG
   [`2ccbca5`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/2ccbca56bb68ffe2f48c042d3eee29da6437461b),
@@ -391,6 +395,8 @@ Proof of completion:
   [`77b5c13`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/77b5c13d37bcbe8eb29066470b62a1c829c59e4c),
   and the request of a revoked promotion
   [`91e9694`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/91e96944b39ea30d897064d8de593ca29df04147).
+  The last audit report before Q1 is
+  [`3d07f16`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/3d07f16c484085f24d240dac66ddc36377f18e0e).
 - Stroopies reliability: transient failures retried with backoff and RPC failover, a send of unknown
   outcome settled by asking the ledger for its hash
   [`9ffac06`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/9ffac067aa6238b356398b7fa3fd4f7441e680b1),
@@ -404,6 +410,8 @@ Proof of completion:
   [`c061592`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/c061592521ca5f1189e64976c03a8c6ffed08e3a),
   [`5b9c245`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/5b9c24596eb2341a614ac4fa6d8171e05616eecf),
   [`8f05155`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/8f051550f5f728adfea3382ac3e1c16b56c9ac22).
+  Later brought to the latest releases
+  [`90ab1da`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:z4KRDyBiL6kP6n5FWP6kJWga6BXJV/commits/90ab1da2b1210aa0c26b5e278666b5f0ae800218).
 - Tansu dApp reads and writes: proposals and project pages read from the ledger
   [`5c474a7`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/5c474a7dc8cb365b7fcfa66f81fbc0e1858f166b),
   [`ec2de64`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/ec2de643a7b1a62654781438e9e6a8fe9aa78dd1),
