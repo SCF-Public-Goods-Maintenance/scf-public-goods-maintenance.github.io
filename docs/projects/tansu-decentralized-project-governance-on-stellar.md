@@ -720,8 +720,7 @@ the **Other** share of $25,000, of which $10,000 are held for D5.
 ### D1: Public Goods Award
 
 - **Q1 round on mainnet:** intake, D&R, on-chain vote, open office hours, tally and execution with
-  SDF Community, in the project `stellarpg2027q1` registered in Q4, whose voting weights we set from
-  the membership contract before the vote opens;
+  SDF Community, in the project `stellarpg2027q1`, registered and given its voting weights in Q4;
 - **Q2 2027 round:** the project and its voting weights set up on mainnet for the next round;
 - **NG:** we run the contract that gives the Pilots their voting weights, and its operators set the
   scores;
@@ -772,8 +771,8 @@ conflicts documented and live on testnet.
 ### D4: Maintenance, Security and Operations
 
 - **Service levels:** our SLOs and continuity obligations filed, and reported for the quarter;
-- **CI node:** our self-hosted Radicle CI node, set up with Ansible and shared through
-  `radicle-ci-cd`, runs the checks and releases of Tansu and of the membership;
+- **CI node:** our self-hosted Radicle CI node, which checks Tansu since Q4, takes on the checks of
+  the membership and the releases of both;
 - **Post-quantum:** a design to move the keys of anonymous votes from RSA to ML-KEM, with one payload
   per ballot as ML-KEM ciphertexts are larger
   [96167d8](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/96167d87dfc5187f25372a497cbb9ba31108734b);
@@ -783,9 +782,9 @@ conflicts documented and live on testnet.
 - **Dependencies:** Soroban SDK, Stellar JS, CI deps kept current;
 - **Drips Wave:** continue to promote Stellar and the Drips Wave platform.
 
-Measure: SLO report in the Q1 deliverables; releases of Tansu and of the membership checked on our CI
-node; the post-quantum design published and discussed; the Audit Bank submission made if SDF opened
-it; dependencies up-to-date.
+Measure: SLO report in the Q1 deliverables; the checks of the membership and a release of Tansu and
+of the membership run on our CI node; the post-quantum design published and discussed; the Audit Bank
+submission made if SDF opened it; dependencies up-to-date.
 
 ### D5: Ad hoc features for the SCF program
 
