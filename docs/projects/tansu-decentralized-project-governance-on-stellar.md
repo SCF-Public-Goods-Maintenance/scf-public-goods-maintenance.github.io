@@ -159,7 +159,8 @@ Proof of completion:
 - Q1 2027 round: [`stellarpg2027q1`](https://app.tansu.dev/project/?name=stellarpg2027q1) registered
   on the mainnet contract on 18 December
   [`0dedd51e…`](https://stellar.expert/explorer/public/tx/0dedd51e30c7e492c2602cd2654dffee1320065a151b207a803ddbff2d12fd65).
-  Its voting weights are not set yet: they come from the membership contract before the vote opens.
+  Its voting weights come from the membership contract, set on 31 December
+  [`613a46df…`](https://stellar.expert/explorer/public/tx/613a46dffcc1dba963d97d2f1af2c1f943fc2208c97df33c814ee5cce773b01b).
 - Nouns Builder: we keep working with the team in the background, and their work is not ready yet.
   More to share later
   [32e2f07](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/issues/32e2f0739c61e8b739fc45053848b0b59f74a19d).
@@ -295,8 +296,7 @@ Proof of completion:
   code.
 - Token-weighted votes: removed from the contract and the dApp. A project that wants token weight
   links a contract that holds the tokens and answers a weight, through `set_nqg_contract`, and the
-  docs, the paper and the Terms say how. It ships with version 5, live on testnet; the upgrade of the
-  mainnet contract follows
+  docs, the paper and the Terms say how. It is live on testnet
   [`3322939`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/3322939ba594da03a08d78ee364c15ebd3fa5702).
 - Security: pre-audit of v4
   [`d29c688`](https://radicle.network/nodes/radicle.consulting-manao.com/rad:zssaAF91kxuquZmZCV2SiK2FNX6s/commits/d29c688b268add0a9f5772af3ea36e25965b7985);
